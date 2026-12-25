@@ -9,8 +9,6 @@
     const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
-    // text from lang/<code>.json (see i18n.js); falls back to the given English string
-    const t = (key, fallback) => (window.I18N ? window.I18N.t(key, fallback) : fallback);
 
     /* ---------- 0. Inject inline SVGs (so their inner paths can be animated) ---------- */
     const SVG = window.SVG_DATA || {};
@@ -18,8 +16,6 @@
         const markup = SVG[el.dataset.svg];
         if (markup) el.innerHTML = markup;
     });
-    // SVG labels (map place names / days) carry data-i18n → translate them once injected
-    if (window.I18N) window.I18N.apply();
 
     if (hasGsap) gsap.registerPlugin(ScrollTrigger);
 
@@ -89,7 +85,7 @@
     const setMenu = (open) => {
         nav.classList.toggle('is-open', open);
         navToggle.setAttribute('aria-expanded', String(open));
-        navToggle.setAttribute('aria-label', open ? t('nav.close', 'Close menu') : t('nav.open', 'Open menu'));
+        navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     };
     navToggle.addEventListener('click', (e) => {
         e.stopPropagation();
@@ -108,7 +104,7 @@
         const io = new IntersectionObserver((entries) => {
             entries.forEach((en) => { if (en.isIntersecting) setActive(en.target.id); });
         }, { rootMargin: '-45% 0px -50% 0px' });
-        ['overview', 'itinerary', 'why-us', 'testimonial'].forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+        navLinks.map((l) => l.getAttribute('href').slice(1)).forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
     }
 
     /* =====================================================
@@ -186,12 +182,16 @@
     /* price counters */
     $$('.price-card__amount[data-count]').forEach((el) => {
         const target = +el.dataset.count;
+        // currency / text around the number comes from the HTML itself (e.g. "USD 1,090", "1,090 €")
+        const m = el.textContent.trim().match(/^(\D*?\s*)\d[\d.,]*(.*)$/);
+        const before = m ? m[1] : '';
+        const after = m ? m[2] : '';
         const obj = { v: 0 };
         ScrollTrigger.create({
             trigger: el, start: 'top 90%', once: true,
             onEnter: () => gsap.to(obj, {
                 v: target, duration: 1.4, ease: 'power2.out',
-                onUpdate: () => { el.textContent = 'AUD ' + Math.round(obj.v).toLocaleString('en-US'); }
+                onUpdate: () => { el.textContent = before + Math.round(obj.v).toLocaleString('en-US') + after; }
             })
         });
     });
@@ -257,7 +257,7 @@
         const qa = (list) => list.map(q).filter(Boolean);
 
         // Route config (layer names from Figma: Line1, line2, Line3, line4, line4_2 …)
-        const plan = {
+        const plan8 = {
             1: { lines: [['#Vector_63', 1]], show: ['#Vector_64', '#Group_35', '#Group_38', '#Group_25', '[id="Day 1,2"]'], focus: '#Group_38' },
             2: { lines: [], show: [], focus: '#Group_38' },
             3: { lines: [['#line2', -1]], show: ['#Group_39', '#Group_27', '[id="Day 3"]'], focus: '#Group_39' },
@@ -267,6 +267,20 @@
             7: { lines: [], show: [], focus: '#Group_43' },
             8: { lines: [['#Vector_76', 1]], show: ['#Vector_77', '#Group_46', '[id="Day 8"]'], focus: '#Group_46' }
         };
+        // 10-day tour (assets/svg/map-10days.svg)
+        const plan10 = {
+            1: { lines: [['#Vector_63', 1]], show: ['#Vector_64', '#Group_35', '#Group_38', '#Group_25', '[id="Day 1,2"]'], focus: '#Group_38' },
+            2: { lines: [['#Line3', 1]], show: ['#Group_39', '#Group_27', '[id="Day 3"]'], focus: '#Group_39' },
+            3: { lines: [['#line2', 1]], show: [], focus: '#Group_38' },
+            4: { lines: [['#Vector_68', 1], ['#Vector_67', 1]], show: ['#Vector_69', '#Group_37', '#Group_41', '#Group_29', '#Group_43', '#Group_31', '[id="Day 4,5,6,7"]'], focus: '#Group_43' },
+            5: { lines: [], show: [], focus: '#Group_43' },
+            6: { lines: [['#t10-bana', 1]], show: ['#t10-bana-dot', '#t10-bana-label'], focus: '#t10-bana-dot' },
+            7: { lines: [['#t10-fly', 1]], show: ['#t10-fly-arrow', '#t10-fly-plane', '#t10-hcmc-dot', '#t10-hcmc-label'], focus: '#t10-hcmc-dot' },
+            8: { lines: [['#t10-cuchi', 1]], show: ['#t10-cuchi-dot', '#t10-cuchi-label'], focus: '#t10-cuchi-dot' },
+            9: { lines: [['#t10-bentre', 1]], show: ['#t10-bentre-dot', '#t10-bentre-label'], focus: '#t10-bentre-dot' },
+            10: { lines: [['#t10-home', 1]], show: ['#t10-home-arrow', '#t10-home-plane', '#t10-home-label'], focus: '#t10-hcmc-dot' }
+        };
+        const plan = days.length === 10 ? plan10 : plan8;
 
 
         // ping ring that marks the current day's location
@@ -441,19 +455,12 @@
         visible = onScreen.isActive;
     }
 
-    /* =====================================================
-       11. plan animation zoom in
-       ===================================================== */
-    gsap.fromTo('.enquire__bg img', { scale: 1 }, { scale: 1.35, ease: 'none', scrollTrigger: { trigger: '.enquire', start: 'top bottom', end: 'bottom top', scrub: true } });
 
     initCommon();
     runLoader();
 
     // re-measure once fonts & images are in
     window.addEventListener('load', () => ScrollTrigger.refresh());
-    if (window.I18N) window.I18N.onChange(() => {
-        requestAnimationFrame(() => { window.dispatchEvent(new Event('resize')); ScrollTrigger.refresh(); });
-    });
 
     /* =====================================================
        Shared (works without GSAP)
@@ -468,6 +475,66 @@
         initHotelModal();
         initReviewModal();
         initVideo();
+        initTourOptions();
+    }
+
+    /* ---------- 10-day tour: hotel category, departure dates, form helpers ---------- */
+    function initTourOptions() {
+        // 3-star / 4-star hotels
+        const tiers = $$('[data-tier]');
+        tiers.forEach((btn) => btn.addEventListener('click', () => {
+            tiers.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+            $$('[data-tier-panel]').forEach((p) => { p.hidden = p.dataset.tierPanel !== btn.dataset.tier; });
+            if (window.ScrollTrigger) ScrollTrigger.refresh();
+        }));
+
+        // departures: filter by month
+        const month = $('#monthFilter');
+        if (month) month.addEventListener('change', () => {
+            $$('#datesTable tbody tr').forEach((tr) => { tr.hidden = month.value !== 'all' && tr.dataset.month !== month.value; });
+            if (window.ScrollTrigger) ScrollTrigger.refresh();
+        });
+
+        // preferred departure → fills Year / Month (those fields only show for flexible dates / private tours)
+        const dep = $('#ddlDeparture');
+        if (!dep) return;
+        const year = $('#ddlYear');
+        const mon = $('#ddlMonth');
+        const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+        if (year.options.length < 2) ['2027', '2028'].forEach((y) => year.add(new Option(y, y)));
+        if (mon.options.length < 2) MONTHS.forEach((m, i) => mon.add(new Option(m, i + 1)));
+        const sync = () => {
+            const m = dep.value.match(/^\d+ (\w{3})\w* (\d{4})$/);
+            $('#rowMonthYear').style.display = dep.value && !m ? '' : 'none';
+            year.value = m ? m[2] : '';
+            mon.value = m ? String(MONTHS.findIndex((x) => x.startsWith(m[1])) + 1) : '';
+        };
+        dep.addEventListener('change', sync);
+        sync();
+        $$('[data-departure]').forEach((b) => b.addEventListener('click', () => {
+            dep.value = b.dataset.departure;
+            sync();
+            $('#enquire').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+            dep.focus({ preventScroll: true });
+        }));
+
+        // − / + steppers: fallback only, the site's own form script wins when it is loaded
+        if (typeof window.changeAdults !== 'function') {
+            window.changeAdults = (d) => { const i = $('#txtAdult'); i.value = Math.min(12, Math.max(1, (+i.value || 0) + d)); };
+        }
+        if (typeof window.changeChildren !== 'function') {
+            const ages = $$('#childrenAgeInputs > *');
+            const show = (n) => {
+                $('#childrenAgeContainer').style.display = n ? '' : 'none';
+                ages.forEach((el, i) => { el.style.display = i < n ? '' : 'none'; });
+            };
+            window.changeChildren = (d) => {
+                const i = $('#txtChildren');
+                i.value = Math.min(ages.length, Math.max(0, (+i.value || 0) + d));
+                show(+i.value);
+            };
+            show(+$('#txtChildren').value || 0);
+        }
     }
 
     /* ---------- journey: collapsible days + sticky title ---------- */
@@ -486,9 +553,7 @@
             if (!btnAll) return;
             const allOpen = days.every((d) => d.classList.contains('is-open'));
             const label = $('.journey__toggle-label', btnAll);
-            const key = allOpen ? 'journey.collapseAll' : 'journey.expandAll';
-            label.setAttribute('data-i18n', key);
-            label.textContent = t(key, allOpen ? 'Collapse all' : 'Expand all');
+            label.textContent = allOpen ? 'Collapse all' : 'Expand all';
             btnAll.setAttribute('aria-expanded', String(allOpen));
         };
         const setOpen = (day, open) => {
@@ -510,7 +575,6 @@
             setAllLabel();
             refreshLater();
         });
-        if (window.I18N) window.I18N.onChange(setAllLabel);
 
         // let other code open a day (map step click)
         section.addEventListener('day:open', (e) => {
@@ -591,8 +655,52 @@
 
     /* ---------- item-hotel modal ---------- */
     function initHotelModal() {
-        // content (city, name, address, description, features) comes from lang/<code>.json → hotels.items.<id>
-        // NOTE: address / description are placeholder copy – replace them with the official hotel information in the JSON files.
+        // modal content per hotel (data-hotel="<id>")
+        // NOTE: address / description are placeholder copy – replace them with the official hotel information.
+        const HOTELS = {
+            "hanoi": {
+                "city": "Hanoi",
+                "name": "Hong Ngoc Dynastie Hotel",
+                "modalCity": "Hanoi · Day 1–3",
+                "address": "Old Quarter, Hoan Kiem District, Hanoi, Vietnam",
+                "desc": "A charming boutique hotel in the heart of Hanoi’s Old Quarter, only a few minutes’ walk from Hoan Kiem Lake. Elegant rooms blend warm wooden décor with modern comforts, making it the perfect base to explore the capital’s streets, temples and night markets.",
+                "features": [
+                    "Breakfast included",
+                    "Free Wi-Fi",
+                    "Air-conditioning",
+                    "Walk to Hoan Kiem Lake",
+                    "24h reception"
+                ]
+            },
+            "halong": {
+                "city": "Ha Long",
+                "name": "Swan Cruise",
+                "modalCity": "Ha Long · Day 3–4",
+                "address": "Ha Long International Cruise Port, Bai Chay, Ha Long, Quang Ninh, Vietnam",
+                "desc": "Spend a night aboard the Swan Cruise, sailing through the emerald waters and limestone karsts of Bai Tu Long Bay. Enjoy private cabins with sea views, Vietnamese cuisine on board, kayaking, a sunset party, a cooking class and morning Tai Chi on the sundeck.",
+                "features": [
+                    "Private cabin with window",
+                    "All meals on board (L, D, B)",
+                    "Kayaking",
+                    "Cooking class",
+                    "Sundeck"
+                ]
+            },
+            "hoian": {
+                "city": "Hoi An",
+                "name": "Vinh Hung Old Town",
+                "modalCity": "Hoi An · Day 4–8",
+                "address": "Ancient Town, Hoi An, Quang Nam, Vietnam",
+                "desc": "Set within walking distance of Hoi An’s lantern-lit Ancient Town, this hotel features bright rooms decorated with local touches and traditional tiles. Relax by the pool after a day exploring the old streets, tailors and riverside cafés.",
+                "features": [
+                    "Breakfast included",
+                    "Outdoor pool",
+                    "Free bicycles",
+                    "Near the Ancient Town",
+                    "Free Wi-Fi"
+                ]
+            }
+        };
         const IMAGES = { hanoi: 'assets/img/hotel-1.jpg', halong: 'assets/img/hotel-2.jpg', hoian: 'assets/img/hotel-3.jpg' };
         const dlg = $('#hotelModal');
         if (!dlg) return;
@@ -607,7 +715,7 @@
         };
         $$('.item-hotel').forEach((btn) => btn.addEventListener('click', () => {
             const id = btn.dataset.hotel;
-            const h = t('hotels.items.' + id);
+            const h = HOTELS[id];
             if (!h) return;
             fill(id, h);
             if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
@@ -627,7 +735,7 @@
         // a real "Read more" button on every card (keyboard + screen readers); clones stay out of the tab order
         $$('.review-card', track).forEach((card) => {
             if ($('.review-card__more', card)) return;
-            card.insertAdjacentHTML('beforeend', '<button type="button" class="review-card__more" data-i18n="reviews.readMore">' + t('reviews.readMore', 'Read more') + '</button>');
+            card.insertAdjacentHTML('beforeend', '<button type="button" class="review-card__more">Read more</button>');
             if (card.getAttribute('aria-hidden') === 'true') $('.review-card__more', card).tabIndex = -1;
         });
         const open = (card) => {

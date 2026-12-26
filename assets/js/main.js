@@ -82,6 +82,36 @@
     onScroll();
     setHeaderH();
 
+    /* back to top: shows while scrolling up, hides at the top, on scroll down, or shortly after scrolling stops */
+    const goTop = $('#goTop');
+    if (goTop) {
+        const STEP = 8;            // ignore tiny movements (touch jitter)
+        const IDLE = 2500;         // time left to reach the button once scrolling stops
+        let lastY = window.scrollY;
+        let idleTimer;
+        let returning = false;     // the button was used: stay hidden on the way up
+        const hide = () => { clearTimeout(idleTimer); goTop.classList.remove('is-visible'); };
+        const hideWhenIdle = () => {
+            clearTimeout(idleTimer);
+            idleTimer = setTimeout(() => { if (goTop.matches(':hover, :focus-visible')) hideWhenIdle(); else hide(); }, IDLE);
+        };
+        window.addEventListener('scroll', () => {
+            const y = window.scrollY;
+            const down = y > lastY;
+            if (y < window.innerHeight) { hide(); lastY = y; if (y < 2) returning = false; return; }
+            if (Math.abs(y - lastY) < STEP) return;
+            lastY = y;
+            if (down) { returning = false; hide(); }
+            else if (!returning) { goTop.classList.add('is-visible'); hideWhenIdle(); }
+        }, { passive: true });
+        ['wheel', 'touchstart'].forEach((t) => window.addEventListener(t, () => { returning = false; }, { passive: true }));
+        goTop.addEventListener('click', () => {
+            returning = true;
+            hide();
+            window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+    }
+
     const setMenu = (open) => {
         nav.classList.toggle('is-open', open);
         navToggle.setAttribute('aria-expanded', String(open));
@@ -140,7 +170,7 @@
                 { y: -30, autoAlpha: 0, stagger: 0.1, duration: 0.8, ease: 'power3.out', clearProps: 'transform,opacity,visibility' }, 0.1)
             .from('.hero__eyebrow', { y: 30, duration: 0.8, ease: 'power3.out' }, 0.3)
             .from('.hero__h1', { y: 50, duration: 1, ease: 'power3.out' }, 0.4)
-            .from('.hero__badges li', { scale: 0, autoAlpha: 0, stagger: 0.12, duration: 0.6, ease: 'back.out(2)' }, 0.6)
+            .from($('.hero__price') ? '.hero__price' : '.hero__badges li', { scale: 0, autoAlpha: 0, stagger: 0.12, duration: 0.6, ease: 'back.out(2)' }, 0.6)
             .from('.intro__media', { y: 80, autoAlpha: 0, duration: 1.1, ease: 'power3.out' }, 0.5);
     }
 
@@ -160,7 +190,15 @@
     }
 
     /* hero background parallax */
-    gsap.to('.hero__bg', { yPercent: 12, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    // driven by the scroll position itself, not ScrollTrigger: a scrubbed tween could miss its last update
+    // (refresh during a scroll to the top) and leave the image shifted down, showing a navy band above it
+    const heroBg = $('.hero__bg');
+    if (heroBg && hero) {
+        const setHeroShift = gsap.quickSetter(heroBg, 'yPercent');
+        const heroParallax = () => setHeroShift(12 * Math.min(1, Math.max(0, window.scrollY / hero.offsetHeight)));
+        ['scroll', 'resize', 'load', 'pageshow'].forEach((t) => window.addEventListener(t, heroParallax, { passive: true }));
+        heroParallax();
+    }
 
     /* =====================================================
        6. Generic reveals

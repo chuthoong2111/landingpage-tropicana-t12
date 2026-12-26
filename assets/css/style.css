@@ -3217,6 +3217,9 @@ ol {
     padding-block: 10px;
     gap: 8px;
   }
+  .journey__head .section-title {
+    font-size: 19px; /* 2/3 of the 28px mobile title */
+  }
   .journey__toggle-all {
     font-size: 14px;
     padding: 4px 4px 4px 14px;
@@ -3532,12 +3535,133 @@ textarea.is-invalid:where(:not(.form-booking *)) {
   background: rgba(255, 255, 255, 0.1);
 }
 
-/* intro: buttons + trust strip */
-.intro__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+/* hero: price with the glow text effect */
+.hero__price {
+  flex-shrink: 0;
+  font-family: var(--f-kanit);
+  font-weight: 700;
+  font-size: clamp(46px, 4.2vw, 80px); /* size of the number; the rest is relative to it */
+  line-height: 1;
+  white-space: nowrap;
 }
+.hero__price-from {
+  font-size: 0.42em;
+}
+/* USD over /person: together exactly as tall as the number (line step = cap height x (1 - 0.4)) */
+.hero__price-unit {
+  display: inline-block;
+  margin-left: -0.12em;
+  font-size: 0.4em;
+  line-height: calc(var(--cap) * 1.5em);
+  --cap: 0.66;
+}
+.hero__price-unit > span {
+  display: block;
+}
+.hero__price-person {
+  font-weight: 400;
+}
+
+/* intro: facts above the text */
+.intro__content .intro__facts {
+  margin-top: 0;
+}
+@media (min-width: 1101px) {
+  .intro__content .intro__facts {
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 15px;
+  }
+  .intro__content .intro__facts li {
+    white-space: nowrap;
+  }
+  .intro__content .intro__facts img {
+    width: 30px;
+    height: 30px;
+  }
+  .intro__content .intro__facts .sep {
+    width: 10px;
+  }
+}
+@media (min-width: 1101px) and (max-width: 1420px) {
+  .intro__content .intro__facts {
+    gap: 10px 20px;
+  }
+  .intro__content .intro__facts .sep {
+    display: none;
+  }
+}
+/* phones: keep "NORTH TO SOUTH · 10 DAYS" inside the screen */
+@media (max-width: 480px) {
+  .hero__h1 {
+    font-size: clamp(22px, 7.2vw, 34px);
+  }
+}
+
+/* intro: two buttons sharing one set of twinkling stars */
+.cta-duo {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.cta-duo__btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 30px;
+  border-radius: 60px;
+  overflow: hidden;
+  isolation: isolate;
+  font-family: var(--f-kanit);
+  font-weight: 700;
+  font-size: clamp(18px, 1.25vw, 24px);
+  line-height: 28px;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.cta-duo__btn--fill {
+  background: linear-gradient(110deg, var(--coral) 0%, #f68a3a 50%, var(--coral) 100%);
+  background-size: 220% 100%;
+  animation:
+    pill-bg 6s ease-in-out infinite,
+    pill-glow 3s ease-in-out infinite;
+}
+.cta-duo__btn--fill::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  bottom: -50%;
+  left: -40%;
+  width: 30%;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.15) 30%,
+    rgba(255, 255, 255, 0.75) 50%,
+    rgba(255, 255, 255, 0.15) 70%,
+    transparent
+  );
+  transform: skewX(-22deg);
+  animation: pill-shine 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  pointer-events: none;
+}
+.cta-duo__btn--line {
+  box-shadow: 0 0 0 2px var(--trop2-300) inset;
+  transition: background-color 0.25s ease;
+}
+.cta-duo__btn--line:hover {
+  background: rgba(246, 147, 32, 0.18);
+}
+.cta-duo__btn:focus-visible {
+  outline: 2px solid var(--trop1-300);
+  outline-offset: 3px;
+}
+
+/* trust strip */
 .trust {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -3820,7 +3944,7 @@ textarea.is-invalid:where(:not(.form-booking *)) {
 .booking__cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
+  align-items: stretch;
   gap: 24px;
   width: 100%;
   max-width: 1600px;
@@ -3967,6 +4091,18 @@ textarea.is-invalid:where(:not(.form-booking *)) {
   width: fit-content;
   margin: 28px auto 0;
 }
+/* consent: only the tick icon is coloured when checked */
+.form-booking .form-consent .form-check-input:checked {
+  border-color: var(--trop1-400);
+  background-color: var(--trop1-400);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.form-booking .form-consent .form-check-input:checked + .form-check-label {
+  border-color: var(--fb-line);
+  background: #fff;
+  color: var(--fb-text);
+  box-shadow: none;
+}
 .footer__offices h3 {
   margin: 0 0 12px;
   font-family: var(--f-kanit);
@@ -4009,7 +4145,7 @@ textarea.is-invalid:where(:not(.form-booking *)) {
   .price__cards--2 {
     grid-template-columns: minmax(0, 1fr);
   }
-  .intro__actions {
+  .cta-duo {
     justify-content: center;
   }
   .together__inner {
@@ -4064,4 +4200,44 @@ textarea.is-invalid:where(:not(.form-booking *)) {
   .footer__offices ul {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* back to top (shown by main.js while scrolling up) */
+.go-top {
+  position: fixed;
+  right: clamp(16px, 2.5vw, 40px);
+  bottom: calc(clamp(16px, 2.5vw, 40px) + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid var(--gray-100);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--neutral-600);
+  cursor: pointer;
+  box-shadow: 0 4px 12px -4px rgba(0, 32, 59, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease,
+    visibility 0.25s,
+    background-color 0.25s ease;
+}
+.go-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.go-top:hover {
+  background: var(--neutral-50);
+  color: var(--trop1-500);
+}
+.go-top:focus-visible {
+  outline: 3px solid var(--trop1-400);
+  outline-offset: 3px;
 }

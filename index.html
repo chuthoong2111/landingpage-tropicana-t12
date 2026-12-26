@@ -23,7 +23,7 @@
         <link rel="stylesheet"
             href="https://fonts.googleapis.com/css2?family=Inter&family=Kanit:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap">
     </noscript>
-    <link rel="stylesheet" href="assets/css/style.css?v=20261225a">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261226f">
 </head>
 
 <body class="is-loading">
@@ -77,16 +77,15 @@
                 <div class="hero__title">
                     <p class="hero__eyebrow">Tropicana Travel · Small Group Journey 2027</p>
                     <h1 class="hero__h1">
-                        <span class="glow-wrap"><span class="hero-glow animate-gradient-shift"
-                                data-text="VIETNAM DISCOVERY">VIETNAM DISCOVERY</span></span>
+                        <span class="hero__name">VIETNAM DISCOVERY</span>
                         <span class="hero__days">NORTH TO SOUTH · 10 DAYS</span>
                     </h1>
                 </div>
-                <ul class="hero__badges" aria-label="Awards">
-                    <li><img src="assets/img/badge-1.jpg" width="80" height="80" alt="Tripadvisor"></li>
-                    <li><img src="assets/img/badge-2.jpg" width="80" height="80" alt="Trustpilot"></li>
-                    <li><img src="assets/img/badge-3.jpg" width="80" height="80" alt="Google reviews"></li>
-                </ul>
+                <p class="hero__price">
+                    <span class="hero__price-from"><span class="glow-wrap"><span class="hero-glow animate-gradient-shift" data-text="From">From</span></span></span>
+                    <span class="hero__price-num"><span class="glow-wrap"><span class="hero-glow animate-gradient-shift" data-text="986">986</span></span></span>
+                    <span class="hero__price-unit"><span><span class="glow-wrap"><span class="hero-glow animate-gradient-shift" data-text="USD">USD</span></span></span><span class="hero__price-person"><span class="glow-wrap"><span class="hero-glow animate-gradient-shift" data-text="/person">/person</span></span></span></span>
+                </p>
             </div>
         </section>
 
@@ -105,27 +104,20 @@
                                     alt="">
                             </button>
                         </div>
-                        <ul class="intro__facts">
-                            <li><img loading="lazy" decoding="async"
-                                    src="assets/svg/icon-calendar.svg" width="40" height="40" alt=""> 10 Days / 9 Nights
-                            </li>
-                            <li class="sep" aria-hidden="true"></li>
-                            <li><img loading="lazy" decoding="async"
-                                    src="assets/svg/icon-private.svg" width="40" height="40" alt=""> Small group · 2–12</li>
-                            <li class="sep" aria-hidden="true"></li>
-                            <li><img loading="lazy" decoding="async"
-                                    src="assets/svg/icon-location.svg" width="40" height="40" alt=""> Hanoi to Ho Chi Minh City</li>
-                        </ul>
                     </div>
 
                     <div class="intro__content">
-                        <h2 class="intro__title">Discover Vietnam from north to south in 10 days</h2>
-                        <div class="price-pill">
-                            <span class="price-pill__label">FROM</span>
-                            <span class="price-pill__value">USD 986 / person</span>
-                            <span class="price-pill__sparkles"
-                                aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-                        </div>
+                        <ul class="intro__facts">
+                            <li><img loading="lazy" decoding="async" src="assets/svg/icon-calendar.svg" width="40"
+                                    height="40" alt=""> 10 Days / 9 Nights
+                            </li>
+                            <li class="sep" aria-hidden="true"></li>
+                            <li><img loading="lazy" decoding="async" src="assets/svg/icon-private.svg" width="40"
+                                    height="40" alt=""> Small group · 2–12</li>
+                            <li class="sep" aria-hidden="true"></li>
+                            <li><img loading="lazy" decoding="async" src="assets/svg/icon-location.svg" width="40"
+                                    height="40" alt=""> Hanoi to Ho Chi Minh City</li>
+                        </ul>
                         <div class="intro__text">
                             <p>Travel from Hanoi to Ho Chi Minh City on a small-group journey through six remarkable
                                 destinations. Discover Hanoi like a local, cruise overnight among the limestone islands
@@ -135,10 +127,14 @@
                                 domestic flights included in the tour price. Departures are guaranteed from 2
                                 travellers, with a maximum of 12 per group.</p>
                         </div>
-                        <p class="intro__note"><strong>Booking:</strong> Book with 30% of land services plus USD 200 for included domestic flights after confirmation. First solo traveller: refundable USD 100 to reserve a place; no tickets issued.</p>
-                        <div class="intro__actions">
-                            <a class="btn btn--orange" href="#price">View dates &amp; prices</a>
-                            <a class="btn btn--ghost" href="#enquire">Enquire now</a>
+                        <p class="intro__note"><strong>Booking:</strong> Book with 30% of land services plus USD 200 for
+                            included domestic flights after confirmation. First solo traveller: refundable USD 100 to
+                            reserve a place; no tickets issued.</p>
+                        <div class="cta-duo">
+                            <a class="cta-duo__btn cta-duo__btn--fill" href="#price">View dates &amp; prices</a>
+                            <a class="cta-duo__btn cta-duo__btn--line" href="#enquire">Enquire now</a>
+                            <span class="price-pill__sparkles"
+                                aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
                         </div>
                     </div>
                 </div>
@@ -146,9 +142,16 @@
 
             <div class="container">
                 <ul class="trust">
-                    <li><span class="trust__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-shield-check.svg" alt="" width="28" height="28"></span><span><strong>Licensed tour operator</strong>Direct local booking</span></li>
-                    <li><span class="trust__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-leaf.svg" alt="" width="28" height="28"></span><span><strong>20+ years in sustainable tourism</strong>Part of Emotion Group</span></li>
-                    <li><span class="trust__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-5.svg" alt="" width="28" height="28"></span><span><strong>24/7 local assistance</strong>Here for you throughout your trip</span></li>
+                    <li><span class="trust__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-shield-check.svg" alt="" width="28"
+                                height="28"></span><span><strong>Licensed tour operator</strong>Direct local
+                            booking</span></li>
+                    <li><span class="trust__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-leaf.svg"
+                                alt="" width="28" height="28"></span><span><strong>20+ years in sustainable
+                                tourism</strong>Part of Emotion Group</span></li>
+                    <li><span class="trust__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-5.svg"
+                                alt="" width="28" height="28"></span><span><strong>24/7 local assistance</strong>Here
+                            for you throughout your trip</span></li>
                 </ul>
             </div>
         </section>
@@ -157,29 +160,41 @@
         <section class="highlights">
             <h2 class="section-title c-sky">EXPERIENCES YOU'LL REMEMBER</h2>
             <div class="galeries-img" id="gallery">
-                <button class="gallery-card" type="button" data-full="assets/img/day-2.jpg" data-caption="Hanoi like a local">
+                <button class="gallery-card" type="button" data-full="assets/img/day-2.jpg"
+                    data-caption="Hanoi like a local">
                     <img src="assets/img/day-2.jpg" alt="" loading="lazy">
-                    <span class="card-label card-label--text"><strong>Hanoi like a local</strong><span>Cyclo ride, Train Street and Vietnamese egg coffee.</span></span>
+                    <span class="card-label card-label--text"><strong>Hanoi like a local</strong><span>Cyclo ride, Train
+                            Street and Vietnamese egg coffee.</span></span>
                 </button>
-                <button class="gallery-card" type="button" data-full="assets/img/gallery-2.jpg" data-caption="Overnight Ha Long Bay cruise">
+                <button class="gallery-card" type="button" data-full="assets/img/gallery-2.jpg"
+                    data-caption="Overnight Ha Long Bay cruise">
                     <img src="assets/img/gallery-2.jpg" alt="" loading="lazy">
-                    <span class="card-label card-label--text"><strong>Overnight Ha Long Bay cruise</strong><span>Kayaking or bamboo boat, cave visits and onboard dining.</span></span>
+                    <span class="card-label card-label--text"><strong>Overnight Ha Long Bay
+                            cruise</strong><span>Kayaking or bamboo boat, cave visits and onboard dining.</span></span>
                 </button>
-                <button class="gallery-card" type="button" data-full="assets/img/gallery-3.jpg" data-caption="Explore Hoi An">
+                <button class="gallery-card" type="button" data-full="assets/img/gallery-3.jpg"
+                    data-caption="Explore Hoi An">
                     <img src="assets/img/gallery-3.jpg" alt="" loading="lazy">
-                    <span class="card-label card-label--text"><strong>Explore Hoi An</strong><span>Discover the lantern-lined streets and historic architecture of the Ancient Town.</span></span>
+                    <span class="card-label card-label--text"><strong>Explore Hoi An</strong><span>Discover the
+                            lantern-lined streets and historic architecture of the Ancient Town.</span></span>
                 </button>
-                <button class="gallery-card" type="button" data-full="assets/img/day-6.jpg" data-caption="Cam Thanh Coconut Village">
+                <button class="gallery-card" type="button" data-full="assets/img/day-6.jpg"
+                    data-caption="Cam Thanh Coconut Village">
                     <img src="assets/img/day-6.jpg" alt="" loading="lazy">
-                    <span class="card-label card-label--text"><strong>Cam Thanh Coconut Village</strong><span>Explore the coconut waterways in a traditional basket boat.</span></span>
+                    <span class="card-label card-label--text"><strong>Cam Thanh Coconut Village</strong><span>Explore
+                            the coconut waterways in a traditional basket boat.</span></span>
                 </button>
-                <button class="gallery-card" type="button" data-full="assets/img/day-5.jpg" data-caption="The iconic Golden Bridge">
+                <button class="gallery-card" type="button" data-full="assets/img/day-5.jpg"
+                    data-caption="The iconic Golden Bridge">
                     <img src="assets/img/day-5.jpg" alt="" loading="lazy">
-                    <span class="card-label card-label--text"><strong>The iconic Golden Bridge</strong><span>Ba Na Hills cable car and mountain scenery.</span></span>
+                    <span class="card-label card-label--text"><strong>The iconic Golden Bridge</strong><span>Ba Na Hills
+                            cable car and mountain scenery.</span></span>
                 </button>
-                <button class="gallery-card" type="button" data-full="assets/img/tour10-day-9.jpg" data-caption="Life along the Mekong Delta">
+                <button class="gallery-card" type="button" data-full="assets/img/tour10-day-9.jpg"
+                    data-caption="Life along the Mekong Delta">
                     <img src="assets/img/tour10-day-9.jpg" alt="" loading="lazy">
-                    <span class="card-label card-label--text"><strong>Life along the Mekong Delta</strong><span>Ben Tre waterways, local workshops and coconut villages.</span></span>
+                    <span class="card-label card-label--text"><strong>Life along the Mekong Delta</strong><span>Ben Tre
+                            waterways, local workshops and coconut villages.</span></span>
                 </button>
             </div>
         </section>
@@ -197,7 +212,8 @@
                 <div class="map-animation" id="mapAnimation">
                     <div class="map-animation__sticky">
                         <div class="map-animation__svg" data-svg="map" role="img"
-                            aria-label="Itinerary map: Hanoi, Ha Long Bay, Da Nang, Hoi An, Ba Na Hills, Ho Chi Minh City, Cu Chi, Ben Tre"></div>
+                            aria-label="Itinerary map: Hanoi, Ha Long Bay, Da Nang, Hoi An, Ba Na Hills, Ho Chi Minh City, Cu Chi, Ben Tre">
+                        </div>
                         <ol class="map-steps map-steps--10" id="mapSteps" aria-hidden="true" data-label="Day">
                             <li>1</li>
                             <li>2</li>
@@ -217,7 +233,8 @@
                     <!-- Day 1 -->
                     <article class="item-day is-open" data-day="1">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="true" aria-controls="day-1-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="true"
+                                aria-controls="day-1-panel">
                                 <span>Day 01. Hanoi Arrival</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -226,13 +243,17 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Welcome to Hanoi! Meet your local team on arrival and transfer to your hotel. Standard check-in is from 2 pm. Spend the remainder of the day at leisure, discovering the city at your own pace.</p>
+                                        <p>Welcome to Hanoi! Meet your local team on arrival and transfer to your hotel.
+                                            Standard check-in is from 2 pm. Spend the remainder of the day at leisure,
+                                            discovering the city at your own pace.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Hanoi.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Hanoi.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-1.jpg" alt="Hanoi Old Quarter">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-1.jpg" alt="Hanoi Old Quarter">
                                     <figcaption class="card-label">Hanoi</figcaption>
                                 </figure>
                             </div>
@@ -242,7 +263,8 @@
                     <!-- Day 2 -->
                     <article class="item-day" data-day="2">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-2-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-2-panel">
                                 <span>Day 02. Hanoi – Ha Long Bay – Overnight Cruise (B, L, D)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -251,14 +273,22 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>After breakfast, depart for <strong>Ha Long Bay</strong>. Board your <strong>overnight cruise</strong> around midday and enjoy lunch surrounded by limestone islands. Discover the bay by <strong>kayak or bamboo boat</strong>, visit caves or enjoy panoramic views, depending on the cruise itinerary. Relax on the sundeck and enjoy dinner on board. Onboard activities are organised by the cruise crew.</p>
+                                        <p>After breakfast, depart for <strong>Ha Long Bay</strong>. Board your
+                                            <strong>overnight cruise</strong> around midday and enjoy lunch surrounded
+                                            by limestone islands. Discover the bay by <strong>kayak or bamboo
+                                                boat</strong>, visit caves or enjoy panoramic views, depending on the
+                                            cruise itinerary. Relax on the sundeck and enjoy dinner on board. Onboard
+                                            activities are organised by the cruise crew.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast, Lunch, Dinner</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Ha Long Bay cruise.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast, Lunch, Dinner</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Ha Long Bay cruise.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-2.jpg" alt="Ha Long Bay overnight cruise">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-2.jpg" alt="Ha Long Bay overnight cruise">
                                     <figcaption class="card-label">Ha Long Bay</figcaption>
                                 </figure>
                             </div>
@@ -268,7 +298,8 @@
                     <!-- Day 3 -->
                     <article class="item-day" data-day="3">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-3-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-3-panel">
                                 <span>Day 03. Ha Long Bay – Hanoi (B, Brunch)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -277,14 +308,20 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Start the morning with breakfast on board and enjoy the final cruise activities, depending on the selected boat and local conditions. Explore a cave or take in the scenery, then enjoy brunch before disembarking. Return to Hanoi and check in at your hotel. The rest of the day is at leisure.</p>
+                                        <p>Start the morning with breakfast on board and enjoy the final cruise
+                                            activities, depending on the selected boat and local conditions. Explore a
+                                            cave or take in the scenery, then enjoy brunch before disembarking. Return
+                                            to Hanoi and check in at your hotel. The rest of the day is at leisure.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast, Brunch</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Hanoi.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast, Brunch</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Hanoi.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-3.jpg" alt="Ha Long Bay limestone islands">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-3.jpg" alt="Ha Long Bay limestone islands">
                                     <figcaption class="card-label">Ha Long Bay</figcaption>
                                 </figure>
                             </div>
@@ -294,7 +331,8 @@
                     <!-- Day 4 -->
                     <article class="item-day" data-day="4">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-4-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-4-panel">
                                 <span>Day 04. Hanoi City Tour – Flight to Da Nang – Hoi An (B)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -303,14 +341,23 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Discover the <strong>Ho Chi Minh complex</strong> (subject to opening), the <strong>One Pillar Pagoda</strong> and the <strong>Temple of Literature</strong>. Explore the <strong>Old Quarter</strong>, with a <strong>cyclo ride</strong> and a taste of <strong>Vietnamese egg coffee</strong>; visit <strong>Train Street</strong> when access permits. Transfer to the airport for your domestic flight to Da Nang. On arrival, your driver transfers you to Hoi An.</p>
+                                        <p>Discover the <strong>Ho Chi Minh complex</strong> (subject to opening), the
+                                            <strong>One Pillar Pagoda</strong> and the <strong>Temple of
+                                                Literature</strong>. Explore the <strong>Old Quarter</strong>, with a
+                                            <strong>cyclo ride</strong> and a taste of <strong>Vietnamese egg
+                                                coffee</strong>; visit <strong>Train Street</strong> when access
+                                            permits. Transfer to the airport for your domestic flight to Da Nang. On
+                                            arrival, your driver transfers you to Hoi An.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Hoi An.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Hoi An.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-4.jpg" alt="Hanoi Train Street">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-4.jpg" alt="Hanoi Train Street">
                                     <figcaption class="card-label">Hanoi</figcaption>
                                 </figure>
                             </div>
@@ -320,7 +367,8 @@
                     <!-- Day 5 -->
                     <article class="item-day" data-day="5">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-5-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-5-panel">
                                 <span>Day 05. Hoi An – Cam Thanh Coconut Village – Ancient Town (B)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -329,14 +377,21 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Visit <strong>Cam Thanh Coconut Village</strong> and enjoy a traditional <strong>basket-boat ride</strong> through the palm-lined waterways. Continue to <strong>Hoi An Ancient Town</strong> to discover its historic merchant houses, Chinese assembly halls, <strong>Japanese Covered Bridge</strong> and colourful streets. Lunch is at your own expense.</p>
+                                        <p>Visit <strong>Cam Thanh Coconut Village</strong> and enjoy a traditional
+                                            <strong>basket-boat ride</strong> through the palm-lined waterways. Continue
+                                            to <strong>Hoi An Ancient Town</strong> to discover its historic merchant
+                                            houses, Chinese assembly halls, <strong>Japanese Covered Bridge</strong> and
+                                            colourful streets. Lunch is at your own expense.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Hoi An.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Hoi An.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-5.jpg" alt="Cam Thanh basket boats">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-5.jpg" alt="Cam Thanh basket boats">
                                     <figcaption class="card-label">Cam Thanh</figcaption>
                                 </figure>
                             </div>
@@ -346,7 +401,8 @@
                     <!-- Day 6 -->
                     <article class="item-day" data-day="6">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-6-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-6-panel">
                                 <span>Day 06. Hoi An – Ba Na Hills – Hoi An (B)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -355,14 +411,22 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Take the <strong>cable car</strong> to <strong>Ba Na Hills</strong>, a mountain resort in Central Vietnam. Visit the iconic <strong>Golden Bridge</strong>, <strong>Linh Ung Pagoda</strong> and gardens, and enjoy the mountain scenery. Return to Hoi An. The <strong>cable car</strong> and main sightseeing programme are included; separately ticketed activities are excluded unless specified.</p>
+                                        <p>Take the <strong>cable car</strong> to <strong>Ba Na Hills</strong>, a
+                                            mountain resort in Central Vietnam. Visit the iconic <strong>Golden
+                                                Bridge</strong>, <strong>Linh Ung Pagoda</strong> and gardens, and enjoy
+                                            the mountain scenery. Return to Hoi An. The <strong>cable car</strong> and
+                                            main sightseeing programme are included; separately ticketed activities are
+                                            excluded unless specified.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Hoi An.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Hoi An.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-6.jpg" alt="Golden Bridge and Ba Na Hills">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-6.jpg" alt="Golden Bridge and Ba Na Hills">
                                     <figcaption class="card-label">Golden Bridge</figcaption>
                                 </figure>
                             </div>
@@ -372,7 +436,8 @@
                     <!-- Day 7 -->
                     <article class="item-day" data-day="7">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-7-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-7-panel">
                                 <span>Day 07. Hoi An Free Time – Da Nang – Flight to Ho Chi Minh City (B)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -381,14 +446,20 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Enjoy free time in Hoi An until your scheduled transfer to Da Nang airport for the included domestic flight to Ho Chi Minh City. On arrival, meet your driver and transfer to your hotel. The free time is without guide or driver.</p>
+                                        <p>Enjoy free time in Hoi An until your scheduled transfer to Da Nang airport
+                                            for the included domestic flight to Ho Chi Minh City. On arrival, meet your
+                                            driver and transfer to your hotel. The free time is without guide or driver.
+                                        </p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Ho Chi Minh City.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Ho Chi Minh City.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-7.jpg" alt="Hoi An Ancient Town">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-7.jpg" alt="Hoi An Ancient Town">
                                     <figcaption class="card-label">Hoi An</figcaption>
                                 </figure>
                             </div>
@@ -398,7 +469,8 @@
                     <!-- Day 8 -->
                     <article class="item-day" data-day="8">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-8-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-8-panel">
                                 <span>Day 08. Ho Chi Minh City – Cu Chi Tunnels – City Tour (B)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -407,14 +479,22 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Visit the <strong>Cu Chi Tunnels</strong> to learn about their historical significance. Return to Ho Chi Minh City for a guided city tour, discovering the <strong>Reunification Palace</strong>, the <strong>Central Post Office</strong>, <strong>Notre Dame Cathedral</strong> (exterior if access is restricted) and <strong>Ben Thanh Market</strong>, subject to opening and available time.</p>
+                                        <p>Visit the <strong>Cu Chi Tunnels</strong> to learn about their historical
+                                            significance. Return to Ho Chi Minh City for a guided city tour, discovering
+                                            the <strong>Reunification Palace</strong>, the <strong>Central Post
+                                                Office</strong>, <strong>Notre Dame Cathedral</strong> (exterior if
+                                            access is restricted) and <strong>Ben Thanh Market</strong>, subject to
+                                            opening and available time.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Ho Chi Minh City.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Ho Chi Minh City.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-8.jpg" alt="Ho Chi Minh City Central Post Office">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-8.jpg" alt="Ho Chi Minh City Central Post Office">
                                     <figcaption class="card-label">Ho Chi Minh City</figcaption>
                                 </figure>
                             </div>
@@ -424,7 +504,8 @@
                     <!-- Day 9 -->
                     <article class="item-day" data-day="9">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-9-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-9-panel">
                                 <span>Day 09. Ho Chi Minh City – Ben Tre – Ho Chi Minh City (B, L)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -433,14 +514,20 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>Travel to <strong>Ben Tre</strong> in the <strong>Mekong Delta</strong>. Cruise along the river and coconut-lined canals, visit local workshops and discover village life. Enjoy lunch at a local restaurant, then return to Ho Chi Minh City after exploring the waterways and countryside.</p>
+                                        <p>Travel to <strong>Ben Tre</strong> in the <strong>Mekong Delta</strong>.
+                                            Cruise along the river and coconut-lined canals, visit local workshops and
+                                            discover village life. Enjoy lunch at a local restaurant, then return to Ho
+                                            Chi Minh City after exploring the waterways and countryside.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast, Lunch</li>
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg" alt="">Overnight: Ho Chi Minh City.</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast, Lunch</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-night.svg"
+                                                alt="">Overnight: Ho Chi Minh City.</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-9.jpg" alt="Ben Tre waterways">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-9.jpg" alt="Ben Tre waterways">
                                     <figcaption class="card-label">Ben Tre</figcaption>
                                 </figure>
                             </div>
@@ -450,7 +537,8 @@
                     <!-- Day 10 -->
                     <article class="item-day" data-day="10">
                         <h3 class="item-day__title">
-                            <button class="item-day__toggle" type="button" aria-expanded="false" aria-controls="day-10-panel">
+                            <button class="item-day__toggle" type="button" aria-expanded="false"
+                                aria-controls="day-10-panel">
                                 <span>Day 10. Ho Chi Minh City Departure (B)</span>
                                 <span class="item-day__chev" aria-hidden="true"></span>
                             </button>
@@ -459,13 +547,17 @@
                             <div class="item-day__inner">
                                 <div class="item-day__body">
                                     <div class="item-day__text">
-                                        <p>After breakfast, check out by midday. Meet your driver for the transfer to the airport for your international flight. Thank you for travelling with Tropicana Travel! Driver only, no guide.</p>
+                                        <p>After breakfast, check out by midday. Meet your driver for the transfer to
+                                            the airport for your international flight. Thank you for travelling with
+                                            Tropicana Travel! Driver only, no guide.</p>
                                     </div>
                                     <ul class="item-day__meta">
-                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg" alt="">Meals: Breakfast</li>
+                                        <li><img loading="lazy" decoding="async" src="assets/svg/icon-meal.svg"
+                                                alt="">Meals: Breakfast</li>
                                     </ul>
                                 </div>
-                                <figure class="item-hightlight"><img loading="lazy" decoding="async" src="assets/img/tour10-day-10.jpg" alt="Ho Chi Minh City">
+                                <figure class="item-hightlight"><img loading="lazy" decoding="async"
+                                        src="assets/img/tour10-day-10.jpg" alt="Ho Chi Minh City">
                                     <figcaption class="card-label">Ho Chi Minh City</figcaption>
                                 </figure>
                             </div>
@@ -478,64 +570,108 @@
         <!-- ============ HOTELS (3-star / 4-star package) ============ -->
         <section class="hotels" id="hotels">
             <h2 class="section-title c-cream">HANDPICKED HOTELS &amp; OVERNIGHT CRUISE</h2>
-            <p class="hotels__lead">The following hotels and cruises, or equivalent properties/cabins, are included according to the selected package and availability.</p>
+            <p class="hotels__lead">The following hotels and cruises, or equivalent properties/cabins, are included
+                according to the selected package and availability.</p>
             <div class="tier-toggle" role="group" aria-label="Hotel category">
                 <button type="button" data-tier="3" aria-pressed="true">3-star package</button>
                 <button type="button" data-tier="4" aria-pressed="false">4-star package</button>
             </div>
             <div class="modals-hotel modals-hotel--4" data-tier-panel="3">
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Hanoi · 2 nights</p>
-                    <div class="item-hotel__img"><img loading="lazy" decoding="async" src="assets/img/tour10-hotel-hanoi.jpg" alt="Hong Ngoc Dynastie Hotel"></div>
-                    <h3 class="item-hotel__name">Hong Ngoc Dynastie Hotel <span class="stars" role="img" aria-label="3 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Hanoi · 2 nights</p>
+                    <div class="item-hotel__img"><img loading="lazy" decoding="async"
+                            src="assets/img/tour10-hotel-hanoi.jpg" alt="Hong Ngoc Dynastie Hotel"></div>
+                    <h3 class="item-hotel__name">Hong Ngoc Dynastie Hotel <span class="stars" role="img"
+                            aria-label="3 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg"
+                                alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img
+                                loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
                     <p class="item-hotel__room">Deluxe City View</p>
                 </article>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Ha Long Bay · 1 night</p>
-                    <div class="item-hotel__img"><img loading="lazy" decoding="async" src="assets/img/tour10-hotel-halong.jpg" alt="Victory Cruise"></div>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Ha Long Bay · 1 night</p>
+                    <div class="item-hotel__img"><img loading="lazy" decoding="async"
+                            src="assets/img/tour10-hotel-halong.jpg" alt="Victory Cruise"></div>
                     <h3 class="item-hotel__name">Victory Cruise</h3>
                     <p class="item-hotel__room">Deluxe Ocean View</p>
                 </article>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Hoi An · 3 nights</p>
-                    <div class="item-hotel__img"><img loading="lazy" decoding="async" src="assets/img/tour10-hotel-hoian.webp" alt="Hoi An Delicacy Hotel"></div>
-                    <h3 class="item-hotel__name">Hoi An Delicacy Hotel <span class="stars" role="img" aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Hoi An · 3 nights</p>
+                    <div class="item-hotel__img"><img loading="lazy" decoding="async"
+                            src="assets/img/tour10-hotel-hoian.webp" alt="Hoi An Delicacy Hotel"></div>
+                    <h3 class="item-hotel__name">Hoi An Delicacy Hotel <span class="stars" role="img"
+                            aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg"
+                                alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img
+                                loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy"
+                                decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
                     <p class="item-hotel__room">Deluxe City View</p>
                 </article>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Ho Chi Minh City · 3 nights</p>
-                    <div class="item-hotel__img"><img loading="lazy" decoding="async" src="assets/img/tour10-hotel-hcmc.webp" alt="GK Central Hotel"></div>
-                    <h3 class="item-hotel__name">GK Central Hotel <span class="stars" role="img" aria-label="3 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Ho Chi Minh City · 3 nights</p>
+                    <div class="item-hotel__img"><img loading="lazy" decoding="async"
+                            src="assets/img/tour10-hotel-hcmc.webp" alt="GK Central Hotel"></div>
+                    <h3 class="item-hotel__name">GK Central Hotel <span class="stars" role="img"
+                            aria-label="3 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg"
+                                alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img
+                                loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
                     <p class="item-hotel__room">Premier Deluxe</p>
                 </article>
             </div>
             <div class="modals-hotel modals-hotel--4" data-tier-panel="4" hidden>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Hanoi · 2 nights</p>
-                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async" src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be confirmed</span></div>
-                    <h3 class="item-hotel__name">Hanoi Pearl <span class="stars" role="img" aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Hanoi · 2 nights</p>
+                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async"
+                            src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be
+                            confirmed</span></div>
+                    <h3 class="item-hotel__name">Hanoi Pearl <span class="stars" role="img" aria-label="4 stars"><img
+                                loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy"
+                                decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""></span></h3>
                     <p class="item-hotel__room">Deluxe City View</p>
                 </article>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Ha Long Bay · 1 night</p>
-                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async" src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be confirmed</span></div>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Ha Long Bay · 1 night</p>
+                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async"
+                            src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be
+                            confirmed</span></div>
                     <h3 class="item-hotel__name">Victory Star</h3>
                     <p class="item-hotel__room">Deluxe Cabin</p>
                 </article>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Hoi An · 3 nights</p>
-                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async" src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be confirmed</span></div>
-                    <h3 class="item-hotel__name">Hoi An Central Boutique <span class="stars" role="img" aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Hoi An · 3 nights</p>
+                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async"
+                            src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be
+                            confirmed</span></div>
+                    <h3 class="item-hotel__name">Hoi An Central Boutique <span class="stars" role="img"
+                            aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg"
+                                alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img
+                                loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy"
+                                decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
                     <p class="item-hotel__room">Deluxe</p>
                 </article>
                 <article class="item-hotel">
-                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg" alt="" width="24" height="24">Ho Chi Minh City · 3 nights</p>
-                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async" src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be confirmed</span></div>
-                    <h3 class="item-hotel__name">Adora Art <span class="stars" role="img" aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span></h3>
+                    <p class="item-hotel__city"><img loading="lazy" decoding="async" src="assets/svg/icon-pin.svg"
+                            alt="" width="24" height="24">Ho Chi Minh City · 3 nights</p>
+                    <div class="item-hotel__img is-empty"><img loading="lazy" decoding="async"
+                            src="assets/svg/logo-mark.svg" alt="" width="110" height="84"><span>Photo to be
+                            confirmed</span></div>
+                    <h3 class="item-hotel__name">Adora Art <span class="stars" role="img" aria-label="4 stars"><img
+                                loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy"
+                                decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""></span></h3>
                     <p class="item-hotel__room">Suite</p>
                 </article>
             </div>
-            <p class="hotels__more">If you would like to explore more of Vietnam or extend your trip to Cambodia, Laos or Thailand, please <a href="#enquire">contact us</a>.</p>
+            <p class="hotels__more">If you would like to explore more of Vietnam or extend your trip to Cambodia, Laos
+                or Thailand, <br> please <a href="#enquire">contact us</a>.</p>
         </section>
 
         <!-- ============ DATES & PRICES ============ -->
@@ -544,18 +680,27 @@
             <div class="price__box">
                 <div class="price__cards price__cards--2">
                     <div class="price-card">
-                        <span class="stars" role="img" aria-label="3 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span>
+                        <span class="stars" role="img" aria-label="3 stars"><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""></span>
                         <p class="price-card__group">3-STAR PACKAGE</p>
                         <p class="price-card__amount" data-count="986">USD 986</p>
                         <p class="price-card__per">per person</p>
-                        <p class="price-card__note">Twin/double or triple sharing · 2 domestic flights included<br>With a single room: USD 1,344 (supplement USD 358)</p>
+                        <p class="price-card__note">Twin/double or triple sharing · 2 domestic flights included<br>With
+                            a single room: USD 1,344 (supplement USD 358)</p>
                     </div>
                     <div class="price-card">
-                        <span class="stars" role="img" aria-label="4 stars"><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async" src="assets/svg/star.svg" alt=""></span>
+                        <span class="stars" role="img" aria-label="4 stars"><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""><img loading="lazy" decoding="async"
+                                src="assets/svg/star.svg" alt=""></span>
                         <p class="price-card__group">4-STAR PACKAGE</p>
                         <p class="price-card__amount" data-count="1204">USD 1,204</p>
                         <p class="price-card__per">per person</p>
-                        <p class="price-card__note">Twin/double or triple sharing · 2 domestic flights included<br>With a single room: USD 1,669 (supplement USD 465)</p>
+                        <p class="price-card__note">Twin/double or triple sharing · 2 domestic flights included<br>With
+                            a single room: USD 1,669 (supplement USD 465)</p>
                     </div>
                 </div>
 
@@ -577,155 +722,197 @@
                     </div>
                     <table class="tour-table" id="datesTable">
                         <thead>
-                            <tr><th scope="col">Arrival in Hanoi</th><th scope="col">End in Ho Chi Minh City</th><th scope="col">3-star / person</th><th scope="col">4-star / person</th><th scope="col">Status</th><th><span class="visually-hidden">Action</span></th></tr>
+                            <tr>
+                                <th scope="col">Arrival in Hanoi</th>
+                                <th scope="col">End in Ho Chi Minh City</th>
+                                <th scope="col">3-star / person</th>
+                                <th scope="col">4-star / person</th>
+                                <th scope="col">Status</th>
+                                <th><span class="visually-hidden">Action</span></th>
+                            </tr>
                         </thead>
                         <tbody>
-                                <tr data-month="Mar">
-                                    <td data-label="Arrival in Hanoi"><strong>12 Mar 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">21 Mar 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="12 Mar 2027" aria-label="Check availability, 12 Mar 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Mar">
-                                    <td data-label="Arrival in Hanoi"><strong>27 Mar 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">5 Apr 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="27 Mar 2027" aria-label="Check availability, 27 Mar 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Apr">
-                                    <td data-label="Arrival in Hanoi"><strong>2 Apr 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">11 Apr 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="2 Apr 2027" aria-label="Check availability, 2 Apr 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Apr">
-                                    <td data-label="Arrival in Hanoi"><strong>9 Apr 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">18 Apr 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="9 Apr 2027" aria-label="Check availability, 9 Apr 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="July">
-                                    <td data-label="Arrival in Hanoi"><strong>2 July 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">11 July 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="2 July 2027" aria-label="Check availability, 2 July 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="July">
-                                    <td data-label="Arrival in Hanoi"><strong>9 July 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">18 July 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="9 July 2027" aria-label="Check availability, 9 July 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Oct">
-                                    <td data-label="Arrival in Hanoi"><strong>1 Oct 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">10 Oct 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="1 Oct 2027" aria-label="Check availability, 1 Oct 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Oct">
-                                    <td data-label="Arrival in Hanoi"><strong>15 Oct 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">24 Oct 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="15 Oct 2027" aria-label="Check availability, 15 Oct 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Nov">
-                                    <td data-label="Arrival in Hanoi"><strong>5 Nov 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">14 Nov 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="5 Nov 2027" aria-label="Check availability, 5 Nov 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Nov">
-                                    <td data-label="Arrival in Hanoi"><strong>19 Nov 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">28 Nov 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="19 Nov 2027" aria-label="Check availability, 19 Nov 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Dec">
-                                    <td data-label="Arrival in Hanoi"><strong>18 Dec 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">27 Dec 2027</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="18 Dec 2027" aria-label="Check availability, 18 Dec 2027">Check availability</button></td>
-                                </tr>
-                                <tr data-month="Dec">
-                                    <td data-label="Arrival in Hanoi"><strong>27 Dec 2027</strong></td>
-                                    <td data-label="End in Ho Chi Minh City">5 Jan 2028</td>
-                                    <td data-label="3-star / person" class="is-price">USD 986</td>
-                                    <td data-label="4-star / person" class="is-price">USD 1,204</td>
-                                    <td data-label="Status"><span class="status-pill">Open</span></td>
-                                    <td class="is-action"><button class="btn btn--orange btn--small" type="button" data-departure="27 Dec 2027" aria-label="Check availability, 27 Dec 2027">Check availability</button></td>
-                                </tr>
+                            <tr data-month="Mar">
+                                <td data-label="Arrival in Hanoi"><strong>12 Mar 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">21 Mar 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="12 Mar 2027" aria-label="Check availability, 12 Mar 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Mar">
+                                <td data-label="Arrival in Hanoi"><strong>27 Mar 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">5 Apr 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="27 Mar 2027" aria-label="Check availability, 27 Mar 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Apr">
+                                <td data-label="Arrival in Hanoi"><strong>2 Apr 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">11 Apr 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="2 Apr 2027" aria-label="Check availability, 2 Apr 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Apr">
+                                <td data-label="Arrival in Hanoi"><strong>9 Apr 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">18 Apr 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="9 Apr 2027" aria-label="Check availability, 9 Apr 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="July">
+                                <td data-label="Arrival in Hanoi"><strong>2 July 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">11 July 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="2 July 2027" aria-label="Check availability, 2 July 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="July">
+                                <td data-label="Arrival in Hanoi"><strong>9 July 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">18 July 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="9 July 2027" aria-label="Check availability, 9 July 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Oct">
+                                <td data-label="Arrival in Hanoi"><strong>1 Oct 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">10 Oct 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="1 Oct 2027" aria-label="Check availability, 1 Oct 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Oct">
+                                <td data-label="Arrival in Hanoi"><strong>15 Oct 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">24 Oct 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="15 Oct 2027" aria-label="Check availability, 15 Oct 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Nov">
+                                <td data-label="Arrival in Hanoi"><strong>5 Nov 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">14 Nov 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="5 Nov 2027" aria-label="Check availability, 5 Nov 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Nov">
+                                <td data-label="Arrival in Hanoi"><strong>19 Nov 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">28 Nov 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="19 Nov 2027" aria-label="Check availability, 19 Nov 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Dec">
+                                <td data-label="Arrival in Hanoi"><strong>18 Dec 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">27 Dec 2027</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="18 Dec 2027" aria-label="Check availability, 18 Dec 2027">Check
+                                        availability</button></td>
+                            </tr>
+                            <tr data-month="Dec">
+                                <td data-label="Arrival in Hanoi"><strong>27 Dec 2027</strong></td>
+                                <td data-label="End in Ho Chi Minh City">5 Jan 2028</td>
+                                <td data-label="3-star / person" class="is-price">USD 986</td>
+                                <td data-label="4-star / person" class="is-price">USD 1,204</td>
+                                <td data-label="Status"><span class="status-pill">Open</span></td>
+                                <td class="is-action"><button class="btn btn--orange btn--small" type="button"
+                                        data-departure="27 Dec 2027" aria-label="Check availability, 27 Dec 2027">Check
+                                        availability</button></td>
+                            </tr>
                         </tbody>
                     </table>
-                    <p class="table-note">Prices are per person, based on twin/double or triple sharing. Two domestic flights included. All prices are displayed in USD. Final price is confirmed before booking. For special requests and seasonal supplements, please contact your travel consultant.</p>
+                    <p class="table-note">Prices are per person, based on twin/double or triple sharing. Two domestic
+                        flights included. All prices are displayed in USD. Final price is confirmed before booking. For
+                        special requests and seasonal supplements, please contact your travel consultant.</p>
                 </div>
 
                 <div class="services">
                     <h3 class="services__title">- TOUR PRICES &amp; SUPPLEMENTS -</h3>
                     <table class="tour-table">
                         <thead>
-                            <tr><th scope="col">Description</th><th scope="col">3-star</th><th scope="col">4-star</th><th scope="col">Basis</th></tr>
+                            <tr>
+                                <th scope="col">Description</th>
+                                <th scope="col">3-star</th>
+                                <th scope="col">4-star</th>
+                                <th scope="col">Basis</th>
+                            </tr>
                         </thead>
                         <tbody>
-                                <tr>
-                                    <td class="is-head"><strong>10-day Vietnam tour – standard price</strong></td>
-                                    <td data-label="3-star" class="is-price">USD 986</td>
-                                    <td data-label="4-star" class="is-price">USD 1,204</td>
-                                    <td data-label="Basis">Per person, twin/double or triple</td>
-                                </tr>
-                                <tr>
-                                    <td class="is-head"><strong>Room sharing basis</strong></td>
-                                    <td data-label="3-star &amp; 4-star" colspan="2">Twin/double or triple</td>
-                                    <td data-label="Basis">Per person</td>
-                                </tr>
-                                <tr>
-                                    <td class="is-head"><strong>Single room supplement (9 nights)</strong></td>
-                                    <td data-label="3-star" class="is-price">USD 358</td>
-                                    <td data-label="4-star" class="is-price">USD 465</td>
-                                    <td data-label="Basis">Per person</td>
-                                </tr>
-                                <tr>
-                                    <td class="is-head"><strong>Total price with single room</strong></td>
-                                    <td data-label="3-star" class="is-price">USD 1,344</td>
-                                    <td data-label="4-star" class="is-price">USD 1,669</td>
-                                    <td data-label="Basis">Per person</td>
-                                </tr>
-                                <tr>
-                                    <td class="is-head"><strong>Extra night in Hanoi, including breakfast</strong></td>
-                                    <td data-label="3-star" class="is-price">USD 65</td>
-                                    <td data-label="4-star" class="is-price">USD 90</td>
-                                    <td data-label="Basis">Per room/night</td>
-                                </tr>
-                                <tr>
-                                    <td class="is-head"><strong>Extra night in Ho Chi Minh City, including breakfast</strong></td>
-                                    <td data-label="3-star" class="is-price">USD 80</td>
-                                    <td data-label="4-star" class="is-price">USD 110</td>
-                                    <td data-label="Basis">Per room/night</td>
-                                </tr>
+                            <tr>
+                                <td class="is-head"><strong>10-day Vietnam tour – standard price</strong></td>
+                                <td data-label="3-star" class="is-price">USD 986</td>
+                                <td data-label="4-star" class="is-price">USD 1,204</td>
+                                <td data-label="Basis">Per person, twin/double or triple</td>
+                            </tr>
+                            <tr>
+                                <td class="is-head"><strong>Room sharing basis</strong></td>
+                                <td data-label="3-star &amp; 4-star" colspan="2">Twin/double or triple</td>
+                                <td data-label="Basis">Per person</td>
+                            </tr>
+                            <tr>
+                                <td class="is-head"><strong>Single room supplement (9 nights)</strong></td>
+                                <td data-label="3-star" class="is-price">USD 358</td>
+                                <td data-label="4-star" class="is-price">USD 465</td>
+                                <td data-label="Basis">Per person</td>
+                            </tr>
+                            <tr>
+                                <td class="is-head"><strong>Total price with single room</strong></td>
+                                <td data-label="3-star" class="is-price">USD 1,344</td>
+                                <td data-label="4-star" class="is-price">USD 1,669</td>
+                                <td data-label="Basis">Per person</td>
+                            </tr>
+                            <tr>
+                                <td class="is-head"><strong>Extra night in Hanoi, including breakfast</strong></td>
+                                <td data-label="3-star" class="is-price">USD 65</td>
+                                <td data-label="4-star" class="is-price">USD 90</td>
+                                <td data-label="Basis">Per room/night</td>
+                            </tr>
+                            <tr>
+                                <td class="is-head"><strong>Extra night in Ho Chi Minh City, including
+                                        breakfast</strong></td>
+                                <td data-label="3-star" class="is-price">USD 80</td>
+                                <td data-label="4-star" class="is-price">USD 110</td>
+                                <td data-label="Basis">Per room/night</td>
+                            </tr>
                         </tbody>
                     </table>
-                    <p class="table-note">For peak-season supplements (including Christmas and New Year), early check-in, late check-out, children’s rates, private tours and other special requests, please contact your travel consultant for availability and a personalised quotation. All prices are in USD and confirmed before booking.</p>
+                    <p class="table-note">For peak-season supplements (including Christmas and New Year), early
+                        check-in, late check-out, children’s rates, private tours and other special requests, please
+                        contact your travel consultant for availability and a personalised quotation. All prices are in
+                        USD and confirmed before booking.</p>
                 </div>
 
                 <div class="services" id="included">
@@ -734,21 +921,33 @@
                         <div>
                             <p class="services__head is-in">The price includes</p>
                             <ul>
-                                <li>8 nights in selected hotels (3-star or 4-star package) and 1 night on an overnight cruise in a private cabin.</li>
-                                <li>Meals as indicated: 9 breakfasts, 1 brunch, 2 lunches and 1 dinner. Drinks excluded unless specified.</li>
-                                <li>2 Vietnam Airlines domestic economy flights including taxes: Hanoi–Da Nang and Da Nang–Ho Chi Minh City.</li>
-                                <li>Air-conditioned transport with driver for transfers as specified in the itinerary.</li>
-                                <li>English-speaking local guides on scheduled sightseeing days, entrance fees and listed activities, including the Ha Long Bay cruise, basket boat, Ba Na Hills cable car and Golden Bridge, Cu Chi Tunnels and Ben Tre excursions. Onboard cruise activities are organised by the cruise crew; no accompanying Tropicana guide on cruise days. No guide or driver during free time; airport transfers as indicated.</li>
+                                <li>8 nights in selected hotels (3-star or 4-star package) and 1 night on an overnight
+                                    cruise in a private cabin.</li>
+                                <li>Meals as indicated: 9 breakfasts, 1 brunch, 2 lunches and 1 dinner. Drinks excluded
+                                    unless specified.</li>
+                                <li>2 Vietnam Airlines domestic economy flights including taxes: Hanoi–Da Nang and Da
+                                    Nang–Ho Chi Minh City.</li>
+                                <li>Air-conditioned transport with driver for transfers as specified in the itinerary.
+                                </li>
+                                <li>English-speaking local guides on scheduled sightseeing days, entrance fees and
+                                    listed activities, including the Ha Long Bay cruise, basket boat, Ba Na Hills cable
+                                    car and Golden Bridge, Cu Chi Tunnels and Ben Tre excursions. Onboard cruise
+                                    activities are organised by the cruise crew; no accompanying Tropicana guide on
+                                    cruise days. No guide or driver during free time; airport transfers as indicated.
+                                </li>
                             </ul>
                         </div>
                         <div>
                             <p class="services__head is-out">The price does not include</p>
                             <ul>
-                                <li>International flights to/from Vietnam. Visa and processing fees where applicable; travel/medical insurance.</li>
+                                <li>International flights to/from Vietnam. Visa and processing fees where applicable;
+                                    travel/medical insurance.</li>
                                 <li>Meals and activities not specified; alcoholic beverages and other drinks.</li>
                                 <li>Tips and gratuities, personal expenses, telephone and laundry.</li>
-                                <li>Single room supplement, additional hotel nights, early check-in and late check-out.</li>
-                                <li>Optional activities, personal itinerary extensions, bank transfer fees (borne by the customer) and applicable payment processing fees disclosed before payment.</li>
+                                <li>Single room supplement, additional hotel nights, early check-in and late check-out.
+                                </li>
+                                <li>Optional activities, personal itinerary extensions, bank transfer fees (borne by the
+                                    customer) and applicable payment processing fees disclosed before payment.</li>
                             </ul>
                         </div>
                     </div>
@@ -760,40 +959,63 @@
         <section class="booking" id="booking">
             <h2 class="section-title c-sky">BOOK WITH CONFIDENCE</h2>
             <ul class="booking__cards">
-                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-4.svg" alt="" width="32" height="32"></span>
+                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async"
+                            src="assets/svg/icon-why-4.svg" alt="" width="32" height="32"></span>
                     <h3>Small groups, guaranteed from 2 travellers</h3>
-                    <p>Maximum 12 travellers per departure.</p></li>
-                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-2.svg" alt="" width="32" height="32"></span>
+                    <p>Maximum 12 travellers per departure.</p>
+                </li>
+                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async"
+                            src="assets/svg/icon-why-2.svg" alt="" width="32" height="32"></span>
                     <h3>Easy booking</h3>
-                    <p>30% land deposit + USD 200 included domestic airfare after confirmation. First solo traveller: refundable USD 100 reservation.</p></li>
-                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-5.svg" alt="" width="32" height="32"></span>
+                    <p>30% land deposit + USD 200 included domestic airfare after confirmation. First solo traveller:
+                        refundable USD 100 reservation.</p>
+                </li>
+                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async"
+                            src="assets/svg/icon-why-5.svg" alt="" width="32" height="32"></span>
                     <h3>Payment schedule</h3>
-                    <p>Domestic flights: USD 200 per person, included in the price, paid before ticketing. Balance due 30 days before departure.</p></li>
-                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-shield-check.svg" alt="" width="32" height="32"></span>
+                    <p>Domestic flights: USD 200 per person, included in the price, paid before ticketing. Balance due
+                        30 days before departure.</p>
+                </li>
+                <li class="booking-card"><span class="booking-card__icon"><img loading="lazy" decoding="async"
+                            src="assets/svg/icon-shield-check.svg" alt="" width="32" height="32"></span>
                     <h3>Book with confidence</h3>
-                    <p>If Tropicana cancels the confirmed booking, a suitable alternative or full refund of payments received will be offered.</p></li>
+                    <p>If Tropicana cancels the confirmed booking, a suitable alternative or full refund of payments
+                        received will be offered.</p>
+                </li>
             </ul>
             <div class="booking__cols">
                 <div class="booking__panel">
                     <h3 class="services__title">Booking &amp; Payment Schedule</h3>
                     <table class="tour-table tour-table--stack">
-                        <thead><tr><th scope="col">Booking stage</th><th scope="col">Payment requirements</th></tr></thead>
+                        <thead>
+                            <tr>
+                                <th scope="col">Booking stage</th>
+                                <th scope="col">Payment requirements</th>
+                            </tr>
+                        </thead>
                         <tbody>
                             <tr>
                                 <td class="is-head"><strong>Booking confirmation</strong></td>
-                                <td>Once at least 2 travellers and services are confirmed: 30% of land services plus USD 200 per person for domestic flights. Deduct any USD 100 reservation payment from the land deposit.</td>
+                                <td>Once at least 2 travellers and services are confirmed: 30% of land services plus USD
+                                    200 per person for domestic flights. Deduct any USD 100 reservation payment from the
+                                    land deposit.</td>
                             </tr>
                             <tr>
-                                <td class="is-head"><strong>Solo traveller – departure has no other bookings</strong></td>
-                                <td>First solo traveller: refundable USD 100 to hold a place until confirmation. No tickets or non-refundable services are booked at this stage. If not confirmed by the agreed date, choose another departure or a full refund.</td>
+                                <td class="is-head"><strong>Solo traveller – departure has no other bookings</strong>
+                                </td>
+                                <td>First solo traveller: refundable USD 100 to hold a place until confirmation. No
+                                    tickets or non-refundable services are booked at this stage. If not confirmed by the
+                                    agreed date, choose another departure or a full refund.</td>
                             </tr>
                             <tr>
                                 <td class="is-head"><strong>Payment fees</strong></td>
-                                <td>Bank transfer fees are borne by the customer; other payment fees are disclosed before payment.</td>
+                                <td>Bank transfer fees are borne by the customer; other payment fees are disclosed
+                                    before payment.</td>
                             </tr>
                             <tr>
                                 <td class="is-head"><strong>Domestic flight ticket issuance</strong></td>
-                                <td>Collect USD 200 per person for both domestic flights before ticketing; included in the advertised price, not an extra charge.</td>
+                                <td>Collect USD 200 per person for both domestic flights before ticketing; included in
+                                    the advertised price, not an extra charge.</td>
                             </tr>
                             <tr>
                                 <td class="is-head"><strong>30 days before departure</strong></td>
@@ -805,29 +1027,63 @@
                             </tr>
                             <tr>
                                 <td class="is-head"><strong>Cancellation by Tropicana</strong></td>
-                                <td>Alternative trip by agreement or full refund of payments received, including the USD 100 reservation deposit if the departure cannot be confirmed.</td>
+                                <td>Alternative trip by agreement or full refund of payments received, including the USD
+                                    100 reservation deposit if the departure cannot be confirmed.</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <div class="booking__panel" id="cancellation">
                     <h3 class="services__title">Cancellation policy</h3>
-                    <p>After your booking is confirmed, the following cancellation fees apply per traveller. Percentage fees are calculated on the total confirmed tour price, including domestic flights and any applicable single room supplement. No separate domestic flight cancellation fee is added.</p>
+                    <p>After your booking is confirmed, the following cancellation fees apply per traveller. Percentage
+                        fees are calculated on the total confirmed tour price, including domestic flights and any
+                        applicable single room supplement. No separate domestic flight cancellation fee is added.</p>
                     <table class="tour-table tour-table--keep">
-                        <thead><tr><th scope="col">Time before departure</th><th scope="col">Fee per traveller</th></tr></thead>
+                        <thead>
+                            <tr>
+                                <th scope="col">Time before departure</th>
+                                <th scope="col">Fee per traveller</th>
+                            </tr>
+                        </thead>
                         <tbody>
-                            <tr><td>More than 45 days</td><td class="is-price">USD 50</td></tr>
-                            <tr><td>31–45 days</td><td class="is-price">20%</td></tr>
-                            <tr><td>21–30 days</td><td class="is-price">30%</td></tr>
-                            <tr><td>15–20 days</td><td class="is-price">50%</td></tr>
-                            <tr><td>8–14 days</td><td class="is-price">75%</td></tr>
-                            <tr><td>0–7 days</td><td class="is-price">100%</td></tr>
-                            <tr><td>No-show or early termination</td><td class="is-price">100%</td></tr>
+                            <tr>
+                                <td>More than 45 days</td>
+                                <td class="is-price">USD 50</td>
+                            </tr>
+                            <tr>
+                                <td>31–45 days</td>
+                                <td class="is-price">20%</td>
+                            </tr>
+                            <tr>
+                                <td>21–30 days</td>
+                                <td class="is-price">30%</td>
+                            </tr>
+                            <tr>
+                                <td>15–20 days</td>
+                                <td class="is-price">50%</td>
+                            </tr>
+                            <tr>
+                                <td>8–14 days</td>
+                                <td class="is-price">75%</td>
+                            </tr>
+                            <tr>
+                                <td>0–7 days</td>
+                                <td class="is-price">100%</td>
+                            </tr>
+                            <tr>
+                                <td>No-show or early termination</td>
+                                <td class="is-price">100%</td>
+                            </tr>
                         </tbody>
                     </table>
                     <h4>Solo travellers</h4>
-                    <p>If you are the first solo traveller and your departure is not yet confirmed, the USD 100 reservation payment is fully refundable if you cancel before confirmation. Once confirmed, the standard cancellation schedule applies, including to solo travellers. A solo traveller on an already confirmed departure follows the same standard terms. Bank transfer fees are borne by the customer.</p>
-                    <p class="table-note">If Tropicana cancels, you may choose an agreed alternative or a full refund of payments received. Mandatory statutory rights remain unaffected.</p>
+                    <p>If you are the first solo traveller and your departure is not yet confirmed, the USD 100
+                        reservation payment is fully refundable if you cancel before confirmation. Once confirmed, the
+                        standard cancellation schedule applies, including to solo travellers. A solo traveller on an
+                        already confirmed departure follows the same standard terms. Bank transfer fees are borne by the
+                        customer.</p>
+                    <p class="table-note">If Tropicana cancels, you may choose an agreed alternative or a full refund of
+                        payments received. Mandatory statutory rights remain unaffected.</p>
                 </div>
             </div>
         </section>
@@ -836,10 +1092,16 @@
         <section class="why" id="why-us">
             <div class="container why__inner">
                 <h2 class="section-title c-ocean">Why Tropicana Travel?</h2>
-                <p class="why__lead">Tropicana Travel is a <strong>Vietnam-based tour operator</strong> and part of Emotion Group, which has <strong>over 20 years of experience in sustainable tourism</strong>. Our local travel specialists combine authentic experiences, thoughtful itineraries and attentive assistance.<br><strong>International tour operator licence: 01-3002/2025/CDLQGVN-GP LHQT.</strong></p>
+                <p class="why__lead">Tropicana Travel is a <strong>Vietnam-based tour operator</strong> and part of
+                    Emotion Group, which has <strong>over 20 years of experience in sustainable tourism</strong>. Our
+                    local travel specialists combine authentic experiences, thoughtful itineraries and attentive
+                    assistance.<br><strong>International tour operator licence: 01-3002/2025/CDLQGVN-GP LHQT.</strong>
+                </p>
 
                 <figure class="why__video">
-                    <div class="why__media why__media--photo"><img loading="lazy" decoding="async" src="assets/img/tour10-team.webp" alt="Tropicana Travel team together with guests" width="2048" height="1536"></div>
+                    <div class="why__media why__media--photo"><img loading="lazy" decoding="async"
+                            src="assets/img/tour10-team.webp" alt="Tropicana Travel team together with guests"
+                            width="2048" height="1536"></div>
                     <figcaption class="why__caption">
                         <span class="why__quote" aria-hidden="true">“</span>
                         <p>Our team with travellers in Vietnam</p>
@@ -851,12 +1113,24 @@
                 <!-- layer: svg animation-line -->
                 <div class="svg-animation-line" data-svg="skyline" aria-hidden="true"></div>
                 <ul class="why__bubbles why__bubbles--6">
-                    <li class="bubble"><span class="bubble__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-4.svg" alt="" width="40" height="40"></span><span>Small groups of 2–12 travellers</span></li>
-                    <li class="bubble is-low"><span class="bubble__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-plane.svg" alt="" width="40" height="40"></span><span>Two domestic flights included</span></li>
-                    <li class="bubble"><span class="bubble__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-hotel.svg" alt="" width="40" height="40"></span><span>Handpicked 3–4 star hotels &amp; cruise</span></li>
-                    <li class="bubble is-low"><span class="bubble__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-leaf.svg" alt="" width="40" height="40"></span><span>Authentic local experiences</span></li>
-                    <li class="bubble"><span class="bubble__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-3.svg" alt="" width="40" height="40"></span><span>Major sightseeing activities included</span></li>
-                    <li class="bubble is-low"><span class="bubble__icon"><img loading="lazy" decoding="async" src="assets/svg/icon-why-5.svg" alt="" width="40" height="40"></span><span>Direct local booking &amp; 24/7 support</span></li>
+                    <li class="bubble"><span class="bubble__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-why-4.svg" alt="" width="40" height="40"></span><span>Small groups
+                            of 2–12 travellers</span></li>
+                    <li class="bubble is-low"><span class="bubble__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-plane.svg" alt="" width="40" height="40"></span><span>Two domestic
+                            flights included</span></li>
+                    <li class="bubble"><span class="bubble__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-hotel.svg" alt="" width="40" height="40"></span><span>Handpicked
+                            3–4 star hotels &amp; cruise</span></li>
+                    <li class="bubble is-low"><span class="bubble__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-leaf.svg" alt="" width="40" height="40"></span><span>Authentic
+                            local experiences</span></li>
+                    <li class="bubble"><span class="bubble__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-why-3.svg" alt="" width="40" height="40"></span><span>Major
+                            sightseeing activities included</span></li>
+                    <li class="bubble is-low"><span class="bubble__icon"><img loading="lazy" decoding="async"
+                                src="assets/svg/icon-why-5.svg" alt="" width="40" height="40"></span><span>Direct local
+                            booking &amp; 24/7 support</span></li>
                 </ul>
             </div>
         </section>
@@ -865,7 +1139,8 @@
         <section class="reviews" id="testimonial">
             <div class="reviews__head">
                 <h2 class="section-title c-sky">What our travellers say</h2>
-                <p>Every trip with Tropicana Travel is crafted with care. Discover what travellers who explored Vietnam with us have to say.</p>
+                <p>Every trip with Tropicana Travel is crafted with care. Discover what travellers who explored Vietnam
+                    with us have to say.</p>
             </div>
 
             <div class="slider-wrap">
@@ -1015,9 +1290,16 @@
             </div>
 
             <div class="reviews__more">
-                <a class="btn btn--outline" href="https://www.tripadvisor.it/Attraction_Review-g293924-d33441761-Reviews-Tropicana_Travel_Vietnam-Hanoi.html" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/img/badge-1.jpg" alt="" width="28" height="28">Tripadvisor</a>
-                <a class="btn btn--outline" href="https://maps.app.goo.gl/Rmg7fbd4d2M7qKge8" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/img/badge-3.jpg" alt="" width="28" height="28">Google Reviews</a>
-                <a class="btn btn--outline" href="https://www.trustpilot.com/review/tropicana-travel.com" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/img/badge-2.jpg" alt="" width="28" height="28">Trustpilot</a>
+                <a class="btn btn--outline"
+                    href="https://www.tripadvisor.it/Attraction_Review-g293924-d33441761-Reviews-Tropicana_Travel_Vietnam-Hanoi.html"
+                    target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async"
+                        src="assets/img/badge-1.jpg" alt="" width="28" height="28">Tripadvisor</a>
+                <a class="btn btn--outline" href="https://maps.app.goo.gl/Rmg7fbd4d2M7qKge8" target="_blank"
+                    rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/img/badge-3.jpg" alt=""
+                        width="28" height="28">Google Reviews</a>
+                <a class="btn btn--outline" href="https://www.trustpilot.com/review/tropicana-travel.com"
+                    target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async"
+                        src="assets/img/badge-2.jpg" alt="" width="28" height="28">Trustpilot</a>
             </div>
         </section>
 
@@ -1026,7 +1308,8 @@
             <div class="container together__inner">
                 <div>
                     <h2 class="section-title c-cream">Travel together</h2>
-                    <p>Travel with friends or family? Contact us to check available places. For a private trip or a larger group, ask our travel specialists for a separate quotation.</p>
+                    <p>Travel with friends or family? Contact us to check available places. For a private trip or a
+                        larger group, ask our travel specialists for a separate quotation.</p>
                 </div>
                 <a class="btn btn--orange" href="#enquire">Ask about your group</a>
             </div>
@@ -1035,46 +1318,81 @@
         <!-- ============ FAQ ============ -->
         <section class="faq" id="faq">
             <h2 class="section-title c-sky">Frequently asked questions</h2>
-            <p class="faq__lead">Have another question? Our local specialists are here to help. <a href="#enquire">Ask us a question</a></p>
+            <p class="faq__lead">Have another question? Our local specialists are here to help. <a href="#enquire">Ask
+                    us a question</a></p>
             <div class="faq__list">
                 <details class="faq-item">
-                    <summary><span>How many travellers are needed to run the tour?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>Departures run from 2 travellers, with a maximum of 12. Availability is checked before booking.</p>
+                    <summary><span>How many travellers are needed to run the tour?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>Departures run from 2 travellers, with a maximum of 12. Availability is checked before booking.
+                    </p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>How much do I pay when booking?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>After confirmation, pay 30% of land services plus USD 200 for included domestic flights before ticketing. First solo traveller: refundable USD 100 only; no tickets issued. Balance due 30 days before departure; full payment for bookings within 30 days. Bank transfer fees are borne by the customer.</p>
+                    <summary><span>How much do I pay when booking?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>After confirmation, pay 30% of land services plus USD 200 for included domestic flights before
+                        ticketing. First solo traveller: refundable USD 100 only; no tickets issued. Balance due 30 days
+                        before departure; full payment for bookings within 30 days. Bank transfer fees are borne by the
+                        customer.</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>Can I book as a solo traveller?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>Yes. If you are the first solo traveller, reserve with refundable USD 100 and agree a confirmation date. No tickets are issued until confirmation. Once at least 2 travellers and services are confirmed, the USD 100 is credited to the 30% land deposit; USD 200 for domestic flights is also due before ticketing. If not confirmed by the agreed date, choose another departure or a full refund. Single supplement applies unless room sharing is agreed. If you cancel before confirmation, the USD 100 reservation payment is refundable; once confirmed, standard cancellation terms apply.</p>
+                    <summary><span>Can I book as a solo traveller?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>Yes. If you are the first solo traveller, reserve with refundable USD 100 and agree a
+                        confirmation date. No tickets are issued until confirmation. Once at least 2 travellers and
+                        services are confirmed, the USD 100 is credited to the 30% land deposit; USD 200 for domestic
+                        flights is also due before ticketing. If not confirmed by the agreed date, choose another
+                        departure or a full refund. Single supplement applies unless room sharing is agreed. If you
+                        cancel before confirmation, the USD 100 reservation payment is refundable; once confirmed,
+                        standard cancellation terms apply.</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>When should I book international flights?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>After receiving written booking confirmation and a confirmed itinerary from our team. If you are the only registered traveller, please wait for departure confirmation before buying non-refundable flights.</p>
+                    <summary><span>When should I book international flights?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>After receiving written booking confirmation and a confirmed itinerary from our team. If you are
+                        the only registered traveller, please wait for departure confirmation before buying
+                        non-refundable flights.</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>Are domestic flights included?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>Yes. The tour price includes Vietnam Airlines economy flights Hanoi–Da Nang and Da Nang–Ho Chi Minh City, including taxes. Baggage conditions will be confirmed before booking.</p>
+                    <summary><span>Are domestic flights included?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>Yes. The tour price includes Vietnam Airlines economy flights Hanoi–Da Nang and Da Nang–Ho Chi
+                        Minh City, including taxes. Baggage conditions will be confirmed before booking.</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>What is the single room supplement?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
+                    <summary><span>What is the single room supplement?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
                     <p>USD 358 for the 3-star package or USD 465 for the 4-star package (9 nights).</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>Can you accommodate dietary requirements?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
+                    <summary><span>Can you accommodate dietary requirements?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
                     <p>Tell us your requirements before booking so we can confirm what can be arranged.</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>Can I extend or book a private tour?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>Yes. Contact us if you would like to explore more of Vietnam or extend your journey to Cambodia, Laos or Thailand.</p>
+                    <summary><span>Can I extend or book a private tour?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>Yes. Contact us if you would like to explore more of Vietnam or extend your journey to Cambodia,
+                        Laos or Thailand.</p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>What is the cancellation policy?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
-                    <p>See the cancellation schedule above: more than 45 days before departure, USD 50 per person; 31–45 days, 20%; 21–30 days, 30%; 15–20 days, 50%; 8–14 days, 75%; 0–7 days, no-show or early termination, 100%. Percentage fees are calculated on the total confirmed tour price, including domestic flights and any applicable single room supplement. No separate domestic flight cancellation fee is added. If you are the first solo traveller and your departure is not yet confirmed, the USD 100 reservation payment is fully refundable if you cancel before confirmation. Once confirmed, the standard cancellation schedule applies, including to solo travellers. A solo traveller on an already confirmed departure follows the same standard terms. Bank transfer fees are borne by the customer. If Tropicana cancels, you may choose an agreed alternative or a full refund of payments received. Mandatory statutory rights remain unaffected.</p>
+                    <summary><span>What is the cancellation policy?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
+                    <p>See the cancellation schedule above: more than 45 days before departure, USD 50 per person; 31–45
+                        days, 20%; 21–30 days, 30%; 15–20 days, 50%; 8–14 days, 75%; 0–7 days, no-show or early
+                        termination, 100%. Percentage fees are calculated on the total confirmed tour price, including
+                        domestic flights and any applicable single room supplement. No separate domestic flight
+                        cancellation fee is added. If you are the first solo traveller and your departure is not yet
+                        confirmed, the USD 100 reservation payment is fully refundable if you cancel before
+                        confirmation. Once confirmed, the standard cancellation schedule applies, including to solo
+                        travellers. A solo traveller on an already confirmed departure follows the same standard terms.
+                        Bank transfer fees are borne by the customer. If Tropicana cancels, you may choose an agreed
+                        alternative or a full refund of payments received. Mandatory statutory rights remain unaffected.
+                    </p>
                 </details>
                 <details class="faq-item">
-                    <summary><span>Is this suitable for families?</span><span class="item-day__chev" aria-hidden="true"></span></summary>
+                    <summary><span>Is this suitable for families?</span><span class="item-day__chev"
+                            aria-hidden="true"></span></summary>
                     <p>Contact us with children’s ages so we can confirm suitability and pricing.</p>
                 </details>
             </div>
@@ -1088,12 +1406,14 @@
                     <h2 class="section-title c-white">START PLANNING YOUR VIETNAM TRIP</h2>
                     <p class="enquire__quote">“No question is too small, no dream is too big.”
                     </p>
-                    <p class="enquire__sub">Free enquiry. No payment required to enquire. We’ll confirm receipt and contact you; this is not a booking confirmation.</p>
+                    <p class="enquire__sub">Free enquiry. No payment required to enquire. We’ll confirm receipt and
+                        contact you; this is not a booking confirmation.</p>
                 </div>
 
                 <div class="z-2 position-relative p-4 form-booking">
                     <div class="bg-white shadow p-4 rounded-4 col-12 fade-up">
-                        <h3 class="d-inline-flex mb-4 pb-2 border-bottom border-primary text-primary fs-5">Tour information</h3>
+                        <h3 class="d-inline-flex mb-4 pb-2 border-bottom border-primary text-primary fs-5">Tour
+                            information</h3>
                         <ul class="d-flex flex-column gap-3 px-0 px-md-3 list-unstyle container-fluid">
                             <!-- Select tour -->
                             <li class="row">
@@ -1103,6 +1423,50 @@
                                         <option value="0">Select...</option>
                                         <option value="1" selected>Vietnam Discovery – North to South · 10 Days</option>
                                     </select>
+                                </div>
+                            </li>
+                            <!-- Arrival in Hanoi (fills the Year / Month fields below) -->
+                            <li class="row">
+                                <label class="form-label col-12 col-md-3" for="ddlDeparture">Arrival in Hanoi <span
+                                        class="text-danger">*</span></label>
+                                <div class="col-12 col-md-9">
+                                    <select class="w-100 form-select" id="ddlDeparture">
+                                        <option value="">Select your arrival date</option>
+                                        <option value="12 Mar 2027">12 Mar 2027 (tour ends 21 Mar 2027)</option>
+                                        <option value="27 Mar 2027">27 Mar 2027 (tour ends 5 Apr 2027)</option>
+                                        <option value="2 Apr 2027">2 Apr 2027 (tour ends 11 Apr 2027)</option>
+                                        <option value="9 Apr 2027">9 Apr 2027 (tour ends 18 Apr 2027)</option>
+                                        <option value="2 July 2027">2 July 2027 (tour ends 11 July 2027)</option>
+                                        <option value="9 July 2027">9 July 2027 (tour ends 18 July 2027)</option>
+                                        <option value="1 Oct 2027">1 Oct 2027 (tour ends 10 Oct 2027)</option>
+                                        <option value="15 Oct 2027">15 Oct 2027 (tour ends 24 Oct 2027)</option>
+                                        <option value="5 Nov 2027">5 Nov 2027 (tour ends 14 Nov 2027)</option>
+                                        <option value="19 Nov 2027">19 Nov 2027 (tour ends 28 Nov 2027)</option>
+                                        <option value="18 Dec 2027">18 Dec 2027 (tour ends 27 Dec 2027)</option>
+                                        <option value="27 Dec 2027">27 Dec 2027 (tour ends 5 Jan 2028)</option>
+                                        <option value="Flexible dates">Flexible dates</option>
+                                        <option value="Private tour">Private tour</option>
+                                    </select>
+                                    <input type="hidden" id="txtDayNumber" value="10">
+                                </div>
+                            </li>
+                            <!-- Month Year -->
+                            <li class="row" id="rowMonthYear">
+                                <label class="form-label col-12 col-md-3" for="month">Preferred period <span
+                                        class="text-danger">*</span></label>
+                                <div class="col-12 col-md-9">
+                                    <div class="g-2 row">
+                                        <div class="col-md">
+                                            <select class="w-100 form-select" id="ddlYear" type="text" title="Année">
+                                                <option value="">Year</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md">
+                                            <select class="w-100 form-select" id="ddlMonth" type="text" title="Mois">
+                                                <option value="">Month</option>
+                                            </select>
+                                        </div>
+                                    </div>
                                 </div>
                             </li>
                             <!-- adult-child-infant -->
@@ -1141,7 +1505,8 @@
                                                 style="right:0; top:0;line-height:24px;font-size:30px;"
                                                 onclick="changeChildren(1)">+</button>
                                         </div>
-                                        <span class="text-danger">Departures are guaranteed from 2 travellers, with a maximum of 12 per group.</span>
+                                        <span class="text-danger">Departures are guaranteed from 2 travellers, with a
+                                            maximum of 12 per group.</span>
 
                                     </div>
                                     <div id="childrenAgeContainer" class="col-span-12"
@@ -1327,63 +1692,24 @@
                                     </div>
                                 </div>
                             </li>
-                            <!-- Preferred departure (fills the Year / Month fields below) -->
-                            <li class="row">
-                                <label class="form-label col-12 col-md-3" for="ddlDeparture">Preferred departure <span class="text-danger">*</span></label>
-                                <div class="col-12 col-md-9">
-                                    <select class="w-100 form-select" id="ddlDeparture">
-                                        <option value="">Select a date</option>
-                                        <option value="12 Mar 2027">12 Mar 2027 – 21 Mar 2027</option>
-                                        <option value="27 Mar 2027">27 Mar 2027 – 5 Apr 2027</option>
-                                        <option value="2 Apr 2027">2 Apr 2027 – 11 Apr 2027</option>
-                                        <option value="9 Apr 2027">9 Apr 2027 – 18 Apr 2027</option>
-                                        <option value="2 July 2027">2 July 2027 – 11 July 2027</option>
-                                        <option value="9 July 2027">9 July 2027 – 18 July 2027</option>
-                                        <option value="1 Oct 2027">1 Oct 2027 – 10 Oct 2027</option>
-                                        <option value="15 Oct 2027">15 Oct 2027 – 24 Oct 2027</option>
-                                        <option value="5 Nov 2027">5 Nov 2027 – 14 Nov 2027</option>
-                                        <option value="19 Nov 2027">19 Nov 2027 – 28 Nov 2027</option>
-                                        <option value="18 Dec 2027">18 Dec 2027 – 27 Dec 2027</option>
-                                        <option value="27 Dec 2027">27 Dec 2027 – 5 Jan 2028</option>
-                                        <option value="Flexible dates">Flexible dates</option>
-                                        <option value="Private tour">Private tour</option>
-                                    </select>
-                                    <input type="hidden" id="txtDayNumber" value="10">
-                                </div>
-                            </li>
-                            <!-- Month Year -->
-                            <li class="row" id="rowMonthYear">
-                                <label class="form-label col-12 col-md-3" for="month">Preferred period <span
-                                        class="text-danger">*</span></label>
-                                <div class="col-12 col-md-9">
-                                    <div class="g-2 row">
-                                        <div class="col-md">
-                                            <select class="w-100 form-select" id="ddlYear" type="text" title="Année">
-                                                <option value="">Year</option>
-                                            </select>
-                                        </div>
-                                        <div class="col-md">
-                                            <select class="w-100 form-select" id="ddlMonth" type="text" title="Mois">
-                                                <option value="">Month</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                </div>
-                            </li>
                             <!-- Hotel -->
                             <li class="row">
-                                <div class="form-label col-12 col-md-3">Hotel category <span class="text-danger">*</span></div>
+                                <div class="form-label col-12 col-md-3">Hotel category <span
+                                        class="text-danger">*</span></div>
                                 <div class="col-12 col-md-9">
                                     <div class="form-check-inline form-check">
-                                        <input class="form-check-input" type="radio" id="cbHotel1" name="hotel" value="3-star">
+                                        <input class="form-check-input" type="radio" id="cbHotel1" name="hotel"
+                                            value="3-star">
                                         <label class="form-check-label" for="cbHotel1">3-star · USD 986</label>
                                     </div>
                                     <div class="form-check-inline form-check">
-                                        <input class="form-check-input" type="radio" id="cbHotel2" name="hotel" value="4-star">
+                                        <input class="form-check-input" type="radio" id="cbHotel2" name="hotel"
+                                            value="4-star">
                                         <label class="form-check-label" for="cbHotel2">4-star · USD 1,204</label>
                                     </div>
                                     <div class="form-check-inline form-check">
-                                        <input class="form-check-input" type="radio" id="cbHotel3" name="hotel" value="Not sure">
+                                        <input class="form-check-input" type="radio" id="cbHotel3" name="hotel"
+                                            value="Not sure">
                                         <label class="form-check-label" for="cbHotel3">Not sure yet</label>
                                     </div>
                                 </div>
@@ -1411,13 +1737,14 @@
                                 <div class="col-12 col-md-9">
                                     <div class="form-floating">
                                         <textarea class="form-control"
-                                            placeholder="Tell us what would make this trip special"
-                                            id="txtMoreInfo" style="height: 100px"></textarea>
+                                            placeholder="Tell us what would make this trip special" id="txtMoreInfo"
+                                            style="height: 100px"></textarea>
                                     </div>
                                 </div>
                             </li>
                         </ul>
-                        <h3 class="d-inline-flex my-4 pb-2 border-bottom border-primary text-primary fs-5">Your contact details</h3>
+                        <h3 class="d-inline-flex my-4 pb-2 border-bottom border-primary text-primary fs-5">Your contact
+                            details</h3>
                         <ul class="d-flex flex-column gap-3 px-0 px-md-3 list-unstyle container-fluid">
                             <!-- Select tour -->
                             <li class="row">
@@ -1477,8 +1804,10 @@
                             </li>
                         </ul>
                         <div class="form-check form-consent">
-                            <input class="form-check-input" type="checkbox" id="cbPrivacy" name="privacy" value="1" required>
-                            <label class="form-check-label" for="cbPrivacy">I have read and agree to the privacy notice.</label>
+                            <input class="form-check-input" type="checkbox" id="cbPrivacy" name="privacy" value="1"
+                                required>
+                            <label class="form-check-label" for="cbPrivacy">I have read and agree to the privacy
+                                notice.</label>
                         </div>
                         <div class="my-4 text-center">
                             <button type="button" id="btnSendLanding"
@@ -1505,7 +1834,9 @@
                     <img loading="lazy" decoding="async" class="logo__img" src="assets/svg/logo-footer.svg" width="313"
                         height="60" alt="Tropicana Travel – Inspire your own journey">
                 </a>
-                <p class="footer__about">Tropicana Travel is a member of and operated by <a href="https://emotion.vn/" target="_blank" rel="noopener noreferrer"><strong>Emotion Vietnam Group</strong></a>.<br>Licensed Vietnam-based tour operator</p>
+                <p class="footer__about">Tropicana Travel is a member of and operated by <a href="https://emotion.vn/"
+                        target="_blank" rel="noopener noreferrer"><strong>Emotion Vietnam
+                            Group</strong></a>.<br>Licensed Vietnam-based tour operator</p>
             </div>
             <div class="footer__mid">
                 <ul class="socials">
@@ -1519,26 +1850,42 @@
                                 src="assets/svg/social-tiktok.svg" width="32" height="32" alt=""></a></li>
                 </ul>
                 <div class="footer__contact">
-                    <p><strong>Hanoi head office:</strong> A2508, M3–M4 Building, 91 Nguyen Chi Thanh, Hanoi, Vietnam</p>
-                    <p><strong>English enquiries:</strong> <a href="https://api.whatsapp.com/send?phone=84987181833" target="_blank" rel="noopener noreferrer">WhatsApp +84 987 181 833</a> - <a href="mailto:info.en@tropicana-travel.com">info.en@tropicana-travel.com</a></p>
-                    <p><strong>Italian enquiries:</strong> <a href="https://api.whatsapp.com/send?phone=84969412316" target="_blank" rel="noopener noreferrer">WhatsApp +84 969 412 316</a> - <a href="mailto:info.it@tropicana-travel.com">info.it@tropicana-travel.com</a></p>
+                    <p><strong>Hanoi head office:</strong> A2508, M3–M4 Building, 91 Nguyen Chi Thanh, Hanoi, Vietnam
+                    </p>
+                    <p><strong>English enquiries:</strong> <a href="https://api.whatsapp.com/send?phone=84987181833"
+                            target="_blank" rel="noopener noreferrer">WhatsApp +84 987 181 833</a> - <a
+                            href="mailto:info.en@tropicana-travel.com">info.en@tropicana-travel.com</a></p>
+                    <p><strong>Italian enquiries:</strong> <a href="https://api.whatsapp.com/send?phone=84969412316"
+                            target="_blank" rel="noopener noreferrer">WhatsApp +84 969 412 316</a> - <a
+                            href="mailto:info.it@tropicana-travel.com">info.it@tropicana-travel.com</a></p>
                 </div>
             </div>
             <div class="footer__offices">
                 <h3>Operations offices</h3>
                 <ul>
-                    <li><strong>Ho Chi Minh City</strong>Apartment M3-02, H2 Building, Hoang Dieu Street, District 4, Ho Chi Minh City, Vietnam</li>
+                    <li><strong>Ho Chi Minh City</strong>Apartment M3-02, H2 Building, Hoang Dieu Street, District 4, Ho
+                        Chi Minh City, Vietnam</li>
                     <li><strong>Hue</strong>153 Phan Boi Chau Street, Hue, Thua Thien Hue, Vietnam</li>
                     <li><strong>Cambodia</strong>House No. 191, Sangkat Sala Komroeuk, Siem Reap, Cambodia</li>
-                    <li><strong>Thailand</strong>55, 57, 59, 4th Floor, Offices 4A &amp; 4B, Chakkrawat Road, Samphanthawong, Bangkok, Thailand</li>
+                    <li><strong>Thailand</strong>55, 57, 59, 4th Floor, Offices 4A &amp; 4B, Chakkrawat Road,
+                        Samphanthawong, Bangkok, Thailand</li>
                 </ul>
             </div>
             <div class="footer__bottom">
                 <p>© Tropicana Travel. All rights reserved.</p>
-                <p><a href="#price">Dates &amp; prices</a> · <a href="#itinerary">Itinerary</a> · <a href="#booking">Booking terms</a></p>
+                <p><a href="#price">Dates &amp; prices</a> · <a href="#itinerary">Itinerary</a> · <a
+                        href="#booking">Booking terms</a></p>
             </div>
         </div>
     </footer>
+
+    <!-- Back to top: only shows while scrolling up -->
+    <button class="go-top" id="goTop" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" />
+        </svg>
+    </button>
 
     <!-- ============ Gallery lightbox ============ -->
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery" hidden>
@@ -1574,8 +1921,8 @@
 
     <script src="assets/js/vendor/gsap.min.js" defer></script>
     <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
-    <script src="assets/js/svg-data-10days.js?v=20261225a" defer></script>
-    <script src="assets/js/main.js?v=20261225a" defer></script>
+    <script src="assets/js/svg-data-10days.js?v=20261226a" defer></script>
+    <script src="assets/js/main.js?v=20261226e" defer></script>
 </body>
 
 </html>
